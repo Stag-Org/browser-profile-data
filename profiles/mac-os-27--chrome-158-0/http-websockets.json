@@ -1,0 +1,359 @@
+{
+  "userAgentId": "mac-os-27--chrome-158-0",
+  "data": [
+    {
+      "method": "GET",
+      "protocol": "http",
+      "domainType": "MainDomain",
+      "isRedirect": false,
+      "resourceType": "WebsocketUpgrade",
+      "originType": "same-origin",
+      "pathname": "/http-websockets/ws",
+      "rawHeaders": [
+        [
+          "Host",
+          "da.stagirite2.com:3018"
+        ],
+        [
+          "Connection",
+          "Upgrade"
+        ],
+        [
+          "Pragma",
+          "no-cache"
+        ],
+        [
+          "Cache-Control",
+          "no-cache"
+        ],
+        [
+          "User-Agent",
+          "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36"
+        ],
+        [
+          "Upgrade",
+          "websocket"
+        ],
+        [
+          "Origin",
+          "http://da.stagirite2.com:3018"
+        ],
+        [
+          "Sec-WebSocket-Version",
+          "13"
+        ],
+        [
+          "Accept-Encoding",
+          "gzip, deflate"
+        ],
+        [
+          "Accept-Language",
+          "en-US,en;q=0.9"
+        ],
+        [
+          "Sec-WebSocket-Key",
+          "PGkmOr5gl083zD6A8+Uzdg=="
+        ],
+        [
+          "Sec-WebSocket-Extensions",
+          "permessage-deflate; client_max_window_bits"
+        ]
+      ]
+    },
+    {
+      "method": "GET",
+      "protocol": "http",
+      "domainType": "SubDomain",
+      "isRedirect": false,
+      "resourceType": "WebsocketUpgrade",
+      "originType": "same-site",
+      "pathname": "/http-websockets/ws",
+      "rawHeaders": [
+        [
+          "Host",
+          "sub.da.stagirite2.com:3018"
+        ],
+        [
+          "Connection",
+          "Upgrade"
+        ],
+        [
+          "Pragma",
+          "no-cache"
+        ],
+        [
+          "Cache-Control",
+          "no-cache"
+        ],
+        [
+          "User-Agent",
+          "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36"
+        ],
+        [
+          "Upgrade",
+          "websocket"
+        ],
+        [
+          "Origin",
+          "http://da.stagirite2.com:3018"
+        ],
+        [
+          "Sec-WebSocket-Version",
+          "13"
+        ],
+        [
+          "Accept-Encoding",
+          "gzip, deflate"
+        ],
+        [
+          "Accept-Language",
+          "en-US,en;q=0.9"
+        ],
+        [
+          "Sec-WebSocket-Key",
+          "pfOUal8OnTgZcUsg117Y7g=="
+        ],
+        [
+          "Sec-WebSocket-Extensions",
+          "permessage-deflate; client_max_window_bits"
+        ]
+      ]
+    },
+    {
+      "method": "GET",
+      "protocol": "http",
+      "domainType": "CrossDomain",
+      "isRedirect": false,
+      "resourceType": "WebsocketUpgrade",
+      "originType": "cross-site",
+      "pathname": "/http-websockets/ws",
+      "rawHeaders": [
+        [
+          "Host",
+          "da.stagirite3.com:3018"
+        ],
+        [
+          "Connection",
+          "Upgrade"
+        ],
+        [
+          "Pragma",
+          "no-cache"
+        ],
+        [
+          "Cache-Control",
+          "no-cache"
+        ],
+        [
+          "User-Agent",
+          "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36"
+        ],
+        [
+          "Upgrade",
+          "websocket"
+        ],
+        [
+          "Origin",
+          "http://da.stagirite2.com:3018"
+        ],
+        [
+          "Sec-WebSocket-Version",
+          "13"
+        ],
+        [
+          "Accept-Encoding",
+          "gzip, deflate"
+        ],
+        [
+          "Accept-Language",
+          "en-US,en;q=0.9"
+        ],
+        [
+          "Sec-WebSocket-Key",
+          "RWIMakwDwBXCujE+kBfbzQ=="
+        ],
+        [
+          "Sec-WebSocket-Extensions",
+          "permessage-deflate; client_max_window_bits"
+        ]
+      ]
+    },
+    {
+      "method": "GET",
+      "protocol": "https",
+      "domainType": "MainDomain",
+      "isRedirect": false,
+      "resourceType": "WebsocketUpgrade",
+      "originType": "same-origin",
+      "pathname": "/http-websockets/ws",
+      "rawHeaders": [
+        [
+          "Host",
+          "da.stagirite2.com:3019"
+        ],
+        [
+          "Connection",
+          "Upgrade"
+        ],
+        [
+          "Pragma",
+          "no-cache"
+        ],
+        [
+          "Cache-Control",
+          "no-cache"
+        ],
+        [
+          "User-Agent",
+          "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36"
+        ],
+        [
+          "Upgrade",
+          "websocket"
+        ],
+        [
+          "Origin",
+          "https://da.stagirite2.com:3019"
+        ],
+        [
+          "Sec-WebSocket-Version",
+          "13"
+        ],
+        [
+          "Accept-Encoding",
+          "gzip, deflate, br, zstd"
+        ],
+        [
+          "Accept-Language",
+          "en-US,en;q=0.9"
+        ],
+        [
+          "Sec-WebSocket-Key",
+          "2zhOLHQmC/B5mwz97WBqPg=="
+        ],
+        [
+          "Sec-WebSocket-Extensions",
+          "permessage-deflate; client_max_window_bits"
+        ]
+      ]
+    },
+    {
+      "method": "GET",
+      "protocol": "https",
+      "domainType": "CrossDomain",
+      "isRedirect": false,
+      "resourceType": "WebsocketUpgrade",
+      "originType": "cross-site",
+      "pathname": "/http-websockets/ws",
+      "rawHeaders": [
+        [
+          "Host",
+          "da.stagirite3.com:3019"
+        ],
+        [
+          "Connection",
+          "Upgrade"
+        ],
+        [
+          "Pragma",
+          "no-cache"
+        ],
+        [
+          "Cache-Control",
+          "no-cache"
+        ],
+        [
+          "User-Agent",
+          "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36"
+        ],
+        [
+          "Upgrade",
+          "websocket"
+        ],
+        [
+          "Origin",
+          "https://da.stagirite2.com:3019"
+        ],
+        [
+          "Sec-WebSocket-Version",
+          "13"
+        ],
+        [
+          "Accept-Encoding",
+          "gzip, deflate, br, zstd"
+        ],
+        [
+          "Accept-Language",
+          "en-US,en;q=0.9"
+        ],
+        [
+          "Sec-WebSocket-Key",
+          "jvvCpcIHv5FO+A6KCLlSeg=="
+        ],
+        [
+          "Sec-WebSocket-Extensions",
+          "permessage-deflate; client_max_window_bits"
+        ]
+      ]
+    },
+    {
+      "method": "GET",
+      "protocol": "https",
+      "domainType": "SubDomain",
+      "isRedirect": false,
+      "resourceType": "WebsocketUpgrade",
+      "originType": "same-site",
+      "pathname": "/http-websockets/ws",
+      "rawHeaders": [
+        [
+          "Host",
+          "sub.da.stagirite2.com:3019"
+        ],
+        [
+          "Connection",
+          "Upgrade"
+        ],
+        [
+          "Pragma",
+          "no-cache"
+        ],
+        [
+          "Cache-Control",
+          "no-cache"
+        ],
+        [
+          "User-Agent",
+          "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36"
+        ],
+        [
+          "Upgrade",
+          "websocket"
+        ],
+        [
+          "Origin",
+          "https://da.stagirite2.com:3019"
+        ],
+        [
+          "Sec-WebSocket-Version",
+          "13"
+        ],
+        [
+          "Accept-Encoding",
+          "gzip, deflate, br, zstd"
+        ],
+        [
+          "Accept-Language",
+          "en-US,en;q=0.9"
+        ],
+        [
+          "Sec-WebSocket-Key",
+          "HMGcdrKethLICC4ylecHZQ=="
+        ],
+        [
+          "Sec-WebSocket-Extensions",
+          "permessage-deflate; client_max_window_bits"
+        ]
+      ]
+    }
+  ]
+}
