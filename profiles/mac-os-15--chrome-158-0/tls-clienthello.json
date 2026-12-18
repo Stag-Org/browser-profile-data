@@ -1,0 +1,422 @@
+{
+  "userAgentId": "mac-os-15--chrome-158-0",
+  "data": {
+    "clientHello": {
+      "type": "ClientHello",
+      "version": "0x303 (TLS 1.2)",
+      "random": {
+        "unixTime": "0x63b6294f",
+        "randomBytes": "088eebaad38fa1ed249ffa5e9cee094709a1d90372de86ca1700feae"
+      },
+      "sessionId": "32 bytes",
+      "ciphers": [
+        "{0x6A, 0x6A} GREASE",
+        "{0x13, 0x01} TLS_AES_128_GCM_SHA256",
+        "{0x13, 0x02} TLS_AES_256_GCM_SHA384",
+        "{0x13, 0x03} TLS_CHACHA20_POLY1305_SHA256",
+        "{0xC0, 0x2B} TLS_ECDHE_ECDSA_WITH_AES_128_GCM_SHA256",
+        "{0xC0, 0x2F} TLS_ECDHE_RSA_WITH_AES_128_GCM_SHA256",
+        "{0xC0, 0x2C} TLS_ECDHE_ECDSA_WITH_AES_256_GCM_SHA384",
+        "{0xC0, 0x30} TLS_ECDHE_RSA_WITH_AES_256_GCM_SHA384",
+        "{0xCC, 0xA9} TLS_ECDHE_ECDSA_WITH_CHACHA20_POLY1305_SHA256",
+        "{0xCC, 0xA8} TLS_ECDHE_RSA_WITH_CHACHA20_POLY1305_SHA256",
+        "{0xC0, 0x13} TLS_ECDHE_RSA_WITH_AES_128_CBC_SHA",
+        "{0xC0, 0x14} TLS_ECDHE_RSA_WITH_AES_256_CBC_SHA",
+        "{0x00, 0x9C} TLS_RSA_WITH_AES_128_GCM_SHA256",
+        "{0x00, 0x9D} TLS_RSA_WITH_AES_256_GCM_SHA384",
+        "{0x00, 0x2F} TLS_RSA_WITH_AES_128_CBC_SHA",
+        "{0x00, 0x35} TLS_RSA_WITH_AES_256_CBC_SHA"
+      ],
+      "compressionMethods": [
+        "No Compression (0x00)"
+      ],
+      "extensions": [
+        {
+          "type": "GREASE",
+          "decimal": 27242,
+          "values": []
+        },
+        {
+          "type": "compress_certificate",
+          "decimal": 27,
+          "values": [
+            "2"
+          ]
+        },
+        {
+          "type": "application_layer_protocol_negotiation",
+          "decimal": 16,
+          "values": [
+            "h2",
+            "http/1.1"
+          ]
+        },
+        {
+          "type": "server_name",
+          "decimal": 0,
+          "values": []
+        },
+        {
+          "type": "key_share",
+          "decimal": 51,
+          "values": [
+            "GREASE (39578): 1 bytes",
+            "X25519MLKEM768 (4588): 1216 bytes",
+            "x25519 (29): 32 bytes"
+          ]
+        },
+        {
+          "type": "session_ticket",
+          "decimal": 35,
+          "values": []
+        },
+        {
+          "type": "status_request",
+          "decimal": 5,
+          "values": []
+        },
+        {
+          "type": "signed_certificate_timestamp",
+          "decimal": 18,
+          "values": []
+        },
+        {
+          "type": "psk_key_exchange_modes",
+          "decimal": 45,
+          "values": [
+            "1"
+          ]
+        },
+        {
+          "type": "ec_point_formats",
+          "decimal": 11,
+          "values": [
+            "uncompressed (0)"
+          ]
+        },
+        {
+          "type": "supported_groups",
+          "decimal": 10,
+          "values": [
+            "GREASE (39578)",
+            "X25519MLKEM768 (4588)",
+            "x25519 (29)",
+            "secp256r1 (23)",
+            "secp384r1 (24)"
+          ]
+        },
+        {
+          "type": "renegotiation_info",
+          "decimal": 65281,
+          "values": []
+        },
+        {
+          "type": "trust_anchors",
+          "decimal": 51764,
+          "values": []
+        },
+        {
+          "type": "supported_versions",
+          "decimal": 43,
+          "values": [
+            "GREASE (43690)",
+            "TLS 1.3 (772)",
+            "TLS 1.2 (771)"
+          ]
+        },
+        {
+          "type": "extended_master_secret",
+          "decimal": 23,
+          "values": []
+        },
+        {
+          "type": "application_settings",
+          "decimal": 17613,
+          "values": [
+            "h2"
+          ]
+        },
+        {
+          "type": "signature_algorithms",
+          "decimal": 13,
+          "values": [
+            "GREASE (0x9a9a)",
+            "mldsa44 (0x0904)",
+            "mldsa65 (0x0905)",
+            "mldsa87 (0x0906)",
+            "ecdsa_secp256r1_sha256 (0x0403)",
+            "rsa_pss_rsae_sha256 (0x0804)",
+            "rsa_pkcs1_sha256 (0x0401)",
+            "ecdsa_secp384r1_sha384 (0x0503)",
+            "rsa_pss_rsae_sha384 (0x0805)",
+            "rsa_pkcs1_sha384 (0x0501)",
+            "rsa_pss_rsae_sha512 (0x0806)",
+            "rsa_pkcs1_sha512 (0x0601)"
+          ]
+        },
+        {
+          "type": "encrypted_client_hello",
+          "decimal": 65037,
+          "values": [
+            "kdf=1 aead=1 enc=32 bytes payload=176 bytes"
+          ]
+        },
+        {
+          "type": "GREASE",
+          "decimal": 47802,
+          "values": []
+        }
+      ],
+      "fields": {
+        "legacyVersion": 771,
+        "sessionIdLength": 32,
+        "ciphers": [
+          27242,
+          4865,
+          4866,
+          4867,
+          49195,
+          49199,
+          49196,
+          49200,
+          52393,
+          52392,
+          49171,
+          49172,
+          156,
+          157,
+          47,
+          53
+        ],
+        "compressionMethods": [
+          0
+        ],
+        "extensions": [
+          {
+            "decimal": 27242,
+            "length": 0
+          },
+          {
+            "decimal": 27,
+            "length": 3
+          },
+          {
+            "decimal": 16,
+            "length": 14
+          },
+          {
+            "decimal": 0,
+            "length": 26
+          },
+          {
+            "decimal": 51,
+            "length": 1263
+          },
+          {
+            "decimal": 35,
+            "length": 0
+          },
+          {
+            "decimal": 5,
+            "length": 5
+          },
+          {
+            "decimal": 18,
+            "length": 0
+          },
+          {
+            "decimal": 45,
+            "length": 2
+          },
+          {
+            "decimal": 11,
+            "length": 2
+          },
+          {
+            "decimal": 10,
+            "length": 12
+          },
+          {
+            "decimal": 65281,
+            "length": 1
+          },
+          {
+            "decimal": 51764,
+            "length": 186
+          },
+          {
+            "decimal": 43,
+            "length": 7
+          },
+          {
+            "decimal": 23,
+            "length": 0
+          },
+          {
+            "decimal": 17613,
+            "length": 5
+          },
+          {
+            "decimal": 13,
+            "length": 26
+          },
+          {
+            "decimal": 65037,
+            "length": 218
+          },
+          {
+            "decimal": 47802,
+            "length": 1
+          }
+        ],
+        "hasServerName": true,
+        "supportedGroups": [
+          39578,
+          4588,
+          29,
+          23,
+          24
+        ],
+        "ecPointFormats": [
+          0
+        ],
+        "signatureAlgorithms": [
+          39578,
+          2308,
+          2309,
+          2310,
+          1027,
+          2052,
+          1025,
+          1283,
+          2053,
+          1281,
+          2054,
+          1537
+        ],
+        "supportedVersions": [
+          43690,
+          772,
+          771
+        ],
+        "alpn": [
+          "h2",
+          "http/1.1"
+        ],
+        "keyShares": [
+          {
+            "group": 39578,
+            "length": 1
+          },
+          {
+            "group": 4588,
+            "length": 1216
+          },
+          {
+            "group": 29,
+            "length": 32
+          }
+        ],
+        "pskKeyExchangeModes": [
+          1
+        ],
+        "certificateCompression": [
+          2
+        ],
+        "applicationSettings": [
+          {
+            "decimal": 17613,
+            "protocols": [
+              "h2"
+            ]
+          }
+        ],
+        "encryptedClientHello": {
+          "type": 0,
+          "kdf": 1,
+          "aead": 1,
+          "configId": 225,
+          "encLength": 32,
+          "payloadLength": 176
+        }
+      },
+      "ja4": "t13d1517h2_8daaf6152771_cb7bf5808d99",
+      "raw": "010007a0030363b6294f088eebaad38fa1ed249ffa5e9cee094709a1d90372de86ca1700feae20e7f46beb900f1a1429650c065b219241ef4c273fd07cb9b755491137d0c56ea600206a6a130113021303c02bc02fc02cc030cca9cca8c013c014009c009d002f0035010007376a6a0000001b00030200020010000e000c02683208687474702f312e310000001a00180000152a2a2a2a2a2a2a2a2a2a2a2a2a2a2a2a2a2a2a2a2a003304ef04ed9a9a00010011ec04c0f64b264c778ab49c9a3bf7bea5b42d65996d6bc057ca5ac0310c3b45cb4db45291c1474a35c92ccd0685d17332a24b4f3ec46ad4a853b7726a66a46c67d1c7ceb473a3a461523509b123cb97f8a039c120fa6194f0fb8877d58608468ef0d63a3fe35bb97ab3e6ca83e5c727ac289eed227fa15a86250b02aaa29a77acb903d24ea61100b5168e736c9a7c7164b4991df0e16296877350392ec29a7ab0d06f6b1a0ada7803f1f5b93c9ab8905871303b5477f549ec9880bab65771c2a8a53931d3d20e65b01b4c8714a278559429388844bd1503c4cfc2309fc82b464847a171086e671a0cb1423b51c459e91bc9fba6102608e350b139830d7f7274c2b008d4520124d40c08c613dca3bdd84896b210ab288a7a7ee6c731b7b057999fa55880632539747c36eb823cef560f9c458cf60669c347b0b351871f641f2bd494d23319b9333412904cf3766410c8074fb6bf00f992658952370061a6ea6fbd889ba61014c0a32c9a181b63a1cd4f5b7fdb455dcb798d94245981640d93830f6f95166cd84d1abbcd8ae1cf2676176fd901cd590f3350caf605bec2999f6daa3395eb8cb49417b53471c08432768ab8a015bca0909badc64b4d72161b66c3abe77af9589c9b12598532487fdaae860853cd0c22b246ccafc970e3757fdc24cba3d78d82882d1631750d627b4110b080dc0fa9a1c1199b41fc336591620f13c2882345932118c3a84504b295083fa47a2082016bc057ddf87623e8899e1b4cb0a01066e905bfda3e39472b80235d5bbca53b5672a186093b80a7d097c2b4e62be6eabfbe0cab64e06034861ec35bbb4e6930309664fa8aa3b3d62397a38b39732d305c43e4b30190e418e8e380381663745572bd16a428b59f94647e21221bd40136b9c23febe8b32acb62283344b81991cc529fd49949c040b4a9fa5852229252160303c56c2547506b65943aabbfaccac062e1bf9be0256342a328b73da30590bc6abac0619d9f55ae04ba0d4f48c66946250db63bc7b3ac9ec388dc291f89195f6ff863cfe1b3931b58f2e31b9d4005f32906d369b8d116b68bd92c49c1cf73d8b1e171b1786c0d0479b840d4b0bde99f32f18de693965a35b49f8cbd3ee6074bd275796124d24223b47a4959fab387a4bdbe1b5a3a152994267dd904c1888a81afa43212c77251b828c199890be2a5de67a246ccb7e47170fb467195ba7be81b8a44c99b42893af4932e29c529123352a66069fd426875ba9e8ca50d9785a75fcabd6956309eec44c4d5743356b16bc6079ff1ba8bab511ca00c55e1678c050d90d78861210707dc6c6e0123b68c7acf6bca0106903cf0a1635c2fd690ae180c401282b2ee7261a2f4b96268c3aba6797db250b5f921c839ba25bb27f49b280227338d1cca7996333e5c105afc1f51c554a6a30cc15cadff258bead449569b19de989ea6abce4e680ed4b1befdd40c42e4a8023885d69b603a426abb9ac6734036296cb46450790568be8e89523f182988d89d1f3a01e6745c596a0ed7eb31842aa749dc0d54896c04f68a58b90bab31a78a454ad000688c9a0ea78731c37b666ec594daa37a73144505b73cb163abf458c2f1b2c465093d4d9b2e3c979b9ec50ddbfd40e23f71962dc08bcd2982a35359edc5991370e0c852eec37defce5a95f94e319a5e072329506f49e9cb67fb721418a872a32b7df0d51c675ae50d8fd709001d0020deafcd2e66bc65f1a574e2012766bdd042f6ee8f71d632cd01aad915933122320023000000050005010000000000120000002d00020101000b00020100000a000c000a9a9a11ec001d00170018ff01000100ca3400ba00b80582df1302010582df1302060582df13020d0582df13020e0582df13020f0582df1302120582df1302130582df13021408839a648c9b2d010708839a648c9b2d010808839a648c9b2d010908839a648c9b2d010a08839a648c9b2d010b08839a648c9b2d010c08839a648c9b2d010d08839a648c9b2d011208839a648c9b2d011304d679090104d679090404d679090504d679090604d679090704d679090804d679090a04d679090b04d679090c04d679090d04d679090f002b000706aaaa030403030017000044cd00050003026832000d001a00189a9a09040905090604030804040105030805050108060601fe0d00da0000010001e10020bf92ffe7aeab69f9f1c7aefb34f3d134157010e559e6fc864c9a9a2fcf7dc31900b04caa07cb01adf80056dc809717c6d672e616422b55de5287ce01b4f5e2ea35814356d5af64105e866fa008b305e94a924c278b821aaa8df0f71676ba05596cf07d1b7631d43a45938b0ea10b8d126e2f6b1a69f706e8d28eeba7628a9284a9146752634f8c11915d32efceb55f279eb751f53037d2084b71e97ca1c6ef74c67de3abb2735faa042508236a7f937cfb446b621b6865bbea39b5540527e3cf690d3362e58883d878e863f015ec7fd090c9baba000100"
+    },
+    "connections": [
+      {
+        "extensions": [
+          27242,
+          27,
+          16,
+          0,
+          51,
+          35,
+          5,
+          18,
+          45,
+          11,
+          10,
+          65281,
+          51764,
+          43,
+          23,
+          17613,
+          13,
+          65037,
+          47802
+        ],
+        "ja4": "t13d1517h2_8daaf6152771_cb7bf5808d99"
+      },
+      {
+        "extensions": [
+          19018,
+          65281,
+          51764,
+          45,
+          16,
+          35,
+          43,
+          13,
+          65037,
+          0,
+          17613,
+          10,
+          51,
+          23,
+          11,
+          27,
+          18,
+          5,
+          35466
+        ],
+        "ja4": "t13d1517h2_8daaf6152771_cb7bf5808d99"
+      },
+      {
+        "extensions": [
+          35466,
+          23,
+          10,
+          5,
+          13,
+          65037,
+          51764,
+          27,
+          0,
+          51,
+          43,
+          45,
+          11,
+          18,
+          16,
+          35,
+          17613,
+          65281,
+          14906,
+          41
+        ],
+        "ja4": "t13d1518h2_8daaf6152771_e2d80978ab2e"
+      }
+    ]
+  }
+}

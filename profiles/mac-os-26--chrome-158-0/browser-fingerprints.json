@@ -22,7 +22,7 @@
         },
         {
           "key": "deviceMemory",
-          "value": 8
+          "value": 32
         },
         {
           "key": "pixelRatio",
@@ -30,20 +30,20 @@
         },
         {
           "key": "hardwareConcurrency",
-          "value": 8
+          "value": 14
         },
         {
           "key": "screenResolution",
           "value": [
-            768,
-            1024
+            1920,
+            1080
           ]
         },
         {
           "key": "availableScreenResolution",
           "value": [
-            738,
-            1024
+            1920,
+            1049
           ]
         },
         {
@@ -199,7 +199,7 @@
             "webgl vendor:WebKit",
             "webgl version:WebGL 1.0 (OpenGL ES 2.0 Chromium)",
             "webgl unmasked vendor:Google Inc. (Apple)",
-            "webgl unmasked renderer:ANGLE (Apple, ANGLE Metal Renderer: Apple M2, Unspecified Version)",
+            "webgl unmasked renderer:ANGLE (Apple, ANGLE Metal Renderer: Apple M4 Pro, Unspecified Version)",
             "webgl vertex shader high float precision:23",
             "webgl vertex shader high float precision rangeMin:127",
             "webgl vertex shader high float precision rangeMax:127",
@@ -240,7 +240,7 @@
         },
         {
           "key": "webglVendorAndRenderer",
-          "value": "Google Inc. (Apple)~ANGLE (Apple, ANGLE Metal Renderer: Apple M2, Unspecified Version)"
+          "value": "Google Inc. (Apple)~ANGLE (Apple, ANGLE Metal Renderer: Apple M4 Pro, Unspecified Version)"
         },
         {
           "key": "adBlock",
@@ -314,12 +314,13 @@
           "key": "enumerateDevices",
           "value": [
             "id=;gid=;audioinput;",
+            "id=;gid=;videoinput;",
             "id=;gid=;audiooutput;"
           ]
         }
       ],
-      "browserHash": "0035f8028b08f3d8193367c7bfac3dc7",
-      "sessionHash": "4e6d91bcbe95253fb5d12915315edc1a"
+      "browserHash": "f3c9ea84a92698c8252713f0a5895e82",
+      "sessionHash": "03b89fd1745d45aeed65122e8adc333c"
     },
     {
       "originatedAt": "/browser-fingerprints/second",
@@ -342,7 +343,7 @@
         },
         {
           "key": "deviceMemory",
-          "value": 8
+          "value": 32
         },
         {
           "key": "pixelRatio",
@@ -350,20 +351,20 @@
         },
         {
           "key": "hardwareConcurrency",
-          "value": 8
+          "value": 14
         },
         {
           "key": "screenResolution",
           "value": [
-            768,
-            1024
+            1920,
+            1080
           ]
         },
         {
           "key": "availableScreenResolution",
           "value": [
-            738,
-            1024
+            1920,
+            1049
           ]
         },
         {
@@ -519,7 +520,7 @@
             "webgl vendor:WebKit",
             "webgl version:WebGL 1.0 (OpenGL ES 2.0 Chromium)",
             "webgl unmasked vendor:Google Inc. (Apple)",
-            "webgl unmasked renderer:ANGLE (Apple, ANGLE Metal Renderer: Apple M2, Unspecified Version)",
+            "webgl unmasked renderer:ANGLE (Apple, ANGLE Metal Renderer: Apple M4 Pro, Unspecified Version)",
             "webgl vertex shader high float precision:23",
             "webgl vertex shader high float precision rangeMin:127",
             "webgl vertex shader high float precision rangeMax:127",
@@ -560,7 +561,7 @@
         },
         {
           "key": "webglVendorAndRenderer",
-          "value": "Google Inc. (Apple)~ANGLE (Apple, ANGLE Metal Renderer: Apple M2, Unspecified Version)"
+          "value": "Google Inc. (Apple)~ANGLE (Apple, ANGLE Metal Renderer: Apple M4 Pro, Unspecified Version)"
         },
         {
           "key": "adBlock",
@@ -634,12 +635,13 @@
           "key": "enumerateDevices",
           "value": [
             "id=;gid=;audioinput;",
+            "id=;gid=;videoinput;",
             "id=;gid=;audiooutput;"
           ]
         }
       ],
-      "browserHash": "0035f8028b08f3d8193367c7bfac3dc7",
-      "sessionHash": "4e6d91bcbe95253fb5d12915315edc1a"
+      "browserHash": "f3c9ea84a92698c8252713f0a5895e82",
+      "sessionHash": "03b89fd1745d45aeed65122e8adc333c"
     }
   ]
 }

@@ -52,7 +52,7 @@
         ],
         [
           "Sec-WebSocket-Key",
-          "kXqjtKqITm5xFmtcvSqWCA=="
+          "8g6Or6tPf0Fgzv77Npkx2w=="
         ],
         [
           "Sec-WebSocket-Extensions",
@@ -111,7 +111,7 @@
         ],
         [
           "Sec-WebSocket-Key",
-          "yqaXkfH9xA2CDUVsCsU5kA=="
+          "SfYeH4W6wZoFT4pujlcHYw=="
         ],
         [
           "Sec-WebSocket-Extensions",
@@ -170,7 +170,7 @@
         ],
         [
           "Sec-WebSocket-Key",
-          "13kf3SlvMkNDYRPLUaASYQ=="
+          "bQoLSr1PWV/46RqHwxJkJw=="
         ],
         [
           "Sec-WebSocket-Extensions",
@@ -229,7 +229,7 @@
         ],
         [
           "Sec-WebSocket-Key",
-          "ipIoWM1K5f8B02qd5yXJjw=="
+          "nzdnkBzBfCrr04RljzOnnw=="
         ],
         [
           "Sec-WebSocket-Extensions",
@@ -288,7 +288,7 @@
         ],
         [
           "Sec-WebSocket-Key",
-          "msIX63cZsv8cuHBGZaoshA=="
+          "PsMOhpUfwuh/CiX4pU3X9w=="
         ],
         [
           "Sec-WebSocket-Extensions",
@@ -347,11 +347,226 @@
         ],
         [
           "Sec-WebSocket-Key",
-          "lCfNvxWPT1zvaualkUl60g=="
+          "y24QPyFuT3lgP+2f64yo7A=="
         ],
         [
           "Sec-WebSocket-Extensions",
           "permessage-deflate; client_max_window_bits"
+        ]
+      ]
+    },
+    {
+      "method": "GET",
+      "protocol": "http",
+      "domainType": "CrossDomain",
+      "isRedirect": false,
+      "resourceType": "WebsocketUpgrade",
+      "originType": "none",
+      "pathname": "/http-websockets/ws",
+      "rawHeaders": [
+        [
+          "Host",
+          "da.stagirite3.com:3018"
+        ],
+        [
+          "User-Agent",
+          "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/150.0.0.0 Safari/537.36"
+        ],
+        [
+          "Accept-Encoding",
+          "gzip, deflate, zstd"
+        ],
+        [
+          "Accept",
+          "*/*"
+        ],
+        [
+          "Via",
+          "1.1 muoxy-orange-sfo2-2-prod-20261217-234316 (squid/6.14)"
+        ],
+        [
+          "X-Forwarded-For",
+          "127.0.0.1"
+        ],
+        [
+          "Cache-Control",
+          "max-age=0"
+        ],
+        [
+          "Connection",
+          "keep-alive"
+        ]
+      ]
+    },
+    {
+      "method": "GET",
+      "protocol": "http",
+      "domainType": "SubDomain",
+      "isRedirect": false,
+      "resourceType": "WebsocketUpgrade",
+      "originType": "none",
+      "pathname": "/http-websockets/ws",
+      "rawHeaders": [
+        [
+          "Host",
+          "sub.da.stagirite2.com:3018"
+        ],
+        [
+          "User-Agent",
+          "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/150.0.0.0 Safari/537.36"
+        ],
+        [
+          "Accept-Encoding",
+          "gzip, deflate, zstd"
+        ],
+        [
+          "Accept",
+          "*/*"
+        ],
+        [
+          "Via",
+          "1.1 muoxy-orange-nyc1-1-prod-20261217-143432 (squid/6.14)"
+        ],
+        [
+          "X-Forwarded-For",
+          "127.0.0.1"
+        ],
+        [
+          "Cache-Control",
+          "max-age=0"
+        ],
+        [
+          "Connection",
+          "keep-alive"
+        ]
+      ]
+    },
+    {
+      "method": "GET",
+      "protocol": "http",
+      "domainType": "MainDomain",
+      "isRedirect": false,
+      "resourceType": "WebsocketUpgrade",
+      "originType": "none",
+      "pathname": "/http-websockets/ws",
+      "rawHeaders": [
+        [
+          "Host",
+          "da.stagirite2.com:3018"
+        ],
+        [
+          "User-Agent",
+          "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/150.0.0.0 Safari/537.36"
+        ],
+        [
+          "Accept-Encoding",
+          "gzip, deflate, zstd"
+        ],
+        [
+          "Accept",
+          "*/*"
+        ],
+        [
+          "Via",
+          "1.1 muoxy-orange-sfo2-1-prod-20261217-234311 (squid/6.14)"
+        ],
+        [
+          "X-Forwarded-For",
+          "127.0.0.1"
+        ],
+        [
+          "Cache-Control",
+          "max-age=0"
+        ],
+        [
+          "Connection",
+          "keep-alive"
+        ]
+      ]
+    },
+    {
+      "method": "GET",
+      "protocol": "http",
+      "domainType": "CrossDomain",
+      "isRedirect": false,
+      "resourceType": "WebsocketUpgrade",
+      "originType": "none",
+      "pathname": "/http-websockets/ws",
+      "rawHeaders": [
+        [
+          "Host",
+          "da.stagirite3.com:3018"
+        ],
+        [
+          "User-Agent",
+          "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/150.0.0.0 Safari/537.36"
+        ],
+        [
+          "Accept-Encoding",
+          "gzip, deflate, zstd"
+        ],
+        [
+          "Accept",
+          "*/*"
+        ],
+        [
+          "Via",
+          "1.1 muoxy-orange-nyc1-1-prod-20261217-143432 (squid/6.14)"
+        ],
+        [
+          "X-Forwarded-For",
+          "127.0.0.1"
+        ],
+        [
+          "Cache-Control",
+          "max-age=0"
+        ],
+        [
+          "Connection",
+          "keep-alive"
+        ]
+      ]
+    },
+    {
+      "method": "GET",
+      "protocol": "http",
+      "domainType": "SubDomain",
+      "isRedirect": false,
+      "resourceType": "WebsocketUpgrade",
+      "originType": "none",
+      "pathname": "/http-websockets/ws",
+      "rawHeaders": [
+        [
+          "Host",
+          "sub.da.stagirite2.com:3018"
+        ],
+        [
+          "User-Agent",
+          "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/150.0.0.0 Safari/537.36"
+        ],
+        [
+          "Accept-Encoding",
+          "gzip, deflate, zstd"
+        ],
+        [
+          "Accept",
+          "*/*"
+        ],
+        [
+          "Via",
+          "1.1 muoxy-orange-nyc1-1-prod-20261217-143432 (squid/6.14)"
+        ],
+        [
+          "X-Forwarded-For",
+          "127.0.0.1"
+        ],
+        [
+          "Cache-Control",
+          "max-age=0"
+        ],
+        [
+          "Connection",
+          "keep-alive"
         ]
       ]
     }

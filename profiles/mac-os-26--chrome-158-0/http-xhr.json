@@ -101,7 +101,7 @@
         ],
         [
           "Content-Length",
-          "83"
+          "84"
         ],
         [
           "User-Agent",
@@ -205,11 +205,7 @@
         ],
         [
           "x-lower-sessionid",
-          "byxwcsft5df"
-        ],
-        [
-          "wy859zavtwh",
-          "1"
+          "mpnmc2g53s"
         ],
         [
           "User-Agent",
@@ -217,7 +213,11 @@
         ],
         [
           "X-HeaDer-sessionId",
-          "2h5hmdbg0ym"
+          "jw5tfw2t8ea"
+        ],
+        [
+          "x6wz6yr9qmf",
+          "1"
         ],
         [
           "Accept",
@@ -257,11 +257,11 @@
         ],
         [
           "x-lower-sessionid",
-          "zyaok34riu"
+          "asxw736a3sr"
         ],
         [
-          "User-Agent",
-          "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36"
+          "lgphbo1t2sg",
+          "1"
         ],
         [
           "Accept",
@@ -269,11 +269,11 @@
         ],
         [
           "X-HeaDer-sessionId",
-          "5rcs0jn6var"
+          "z2uqovbcgbk"
         ],
         [
-          "p7z7w8zuqnn",
-          "1"
+          "User-Agent",
+          "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36"
         ],
         [
           "Referer",
@@ -309,15 +309,11 @@
         ],
         [
           "Content-Length",
-          "81"
-        ],
-        [
-          "j535abii83m",
-          "1"
+          "85"
         ],
         [
           "x-lower-sessionid",
-          "82ev4gpinwh"
+          "a3dvlu8ewu"
         ],
         [
           "User-Agent",
@@ -325,11 +321,15 @@
         ],
         [
           "X-HeaDer-sessionId",
-          "km9yzbj9un"
+          "y4ag99ag6"
         ],
         [
           "Content-Type",
           "text/plain;charset=UTF-8"
+        ],
+        [
+          "sj18jmfkbt",
+          "1"
         ],
         [
           "Accept",
@@ -373,15 +373,19 @@
         ],
         [
           "Content-Length",
-          "86"
+          "84"
+        ],
+        [
+          "mhzbt71kdt",
+          "1"
         ],
         [
           "x-lower-sessionid",
-          "9hsca57c8wd"
+          "3d9twgu9evf"
         ],
         [
-          "gbdsg72kx6n",
-          "1"
+          "User-Agent",
+          "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36"
         ],
         [
           "Accept",
@@ -389,15 +393,11 @@
         ],
         [
           "X-HeaDer-sessionId",
-          "fy7onov59gq"
+          "q0dtgwbapf"
         ],
         [
           "Content-Type",
           "application/x-www-form-urlencoded"
-        ],
-        [
-          "User-Agent",
-          "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36"
         ],
         [
           "Origin",
@@ -525,7 +525,7 @@
         ],
         [
           "Content-Length",
-          "85"
+          "83"
         ],
         [
           "User-Agent",
@@ -577,7 +577,7 @@
         ],
         [
           "Content-Length",
-          "81"
+          "86"
         ],
         [
           "User-Agent",
@@ -637,7 +637,7 @@
         ],
         [
           "Access-Control-Request-Headers",
-          "d98xomad9wu,x-header-sessionid,x-lower-sessionid"
+          "m8y7vzqbje,x-header-sessionid,x-lower-sessionid"
         ],
         [
           "Origin",
@@ -684,20 +684,20 @@
           "keep-alive"
         ],
         [
-          "d98xomad9wu",
+          "x-lower-sessionid",
+          "lwgjjgd476h"
+        ],
+        [
+          "m8y7vzqbje",
           "1"
         ],
         [
-          "x-lower-sessionid",
-          "gp0ru0vywx7"
+          "X-HeaDer-sessionId",
+          "kcas66tikef"
         ],
         [
           "User-Agent",
           "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36"
-        ],
-        [
-          "X-HeaDer-sessionId",
-          "aje9be0pya5"
         ],
         [
           "Accept",
@@ -749,7 +749,7 @@
         ],
         [
           "Access-Control-Request-Headers",
-          "chci69mtmxb,x-header-sessionid,x-lower-sessionid"
+          "oyjr382n3j8,x-header-sessionid,x-lower-sessionid"
         ],
         [
           "Origin",
@@ -797,10 +797,10 @@
         ],
         [
           "x-lower-sessionid",
-          "atvtgjpyu9i"
+          "7xz5paru4oc"
         ],
         [
-          "chci69mtmxb",
+          "oyjr382n3j8",
           "1"
         ],
         [
@@ -813,7 +813,7 @@
         ],
         [
           "X-HeaDer-sessionId",
-          "u1kkk7tfin"
+          "t8u044nv03a"
         ],
         [
           "Origin",
@@ -861,7 +861,7 @@
         ],
         [
           "Access-Control-Request-Headers",
-          "6tu50607i89,x-header-sessionid,x-lower-sessionid"
+          "it768mjmt9,x-header-sessionid,x-lower-sessionid"
         ],
         [
           "Origin",
@@ -912,8 +912,12 @@
           "82"
         ],
         [
+          "it768mjmt9",
+          "1"
+        ],
+        [
           "x-lower-sessionid",
-          "vhuhlp0q20g"
+          "8lp9hy0ao86"
         ],
         [
           "User-Agent",
@@ -921,11 +925,7 @@
         ],
         [
           "X-HeaDer-sessionId",
-          "nh8tuxa2v5c"
-        ],
-        [
-          "6tu50607i89",
-          "1"
+          "g323mens6h4"
         ],
         [
           "Content-Type",
@@ -981,7 +981,7 @@
         ],
         [
           "Access-Control-Request-Headers",
-          "1ewo7biyj8q,x-header-sessionid,x-lower-sessionid"
+          "un4gz3ocoyp,x-header-sessionid,x-lower-sessionid"
         ],
         [
           "Origin",
@@ -1029,551 +1029,323 @@
         ],
         [
           "Content-Length",
-          "84"
-        ],
-        [
-          "x-lower-sessionid",
-          "3my03sbkp8r"
-        ],
-        [
-          "User-Agent",
-          "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36"
-        ],
-        [
-          "Accept",
-          "application/json, text/plain, */*"
-        ],
-        [
-          "X-HeaDer-sessionId",
-          "vkr35iqa7vm"
-        ],
-        [
-          "Content-Type",
-          "application/x-www-form-urlencoded"
-        ],
-        [
-          "1ewo7biyj8q",
-          "1"
-        ],
-        [
-          "Origin",
-          "http://da.stagirite2.com:3020"
-        ],
-        [
-          "Referer",
-          "http://da.stagirite2.com:3020/"
-        ],
-        [
-          "Accept-Encoding",
-          "gzip, deflate"
-        ],
-        [
-          "Accept-Language",
-          "en-US,en;q=0.9"
-        ]
-      ]
-    },
-    {
-      "method": "GET",
-      "protocol": "http",
-      "domainType": "CrossDomain",
-      "originType": "cross-site",
-      "resourceType": "XHR",
-      "isRedirect": false,
-      "pathname": "/http-xhr/axios-nocustom-headers.json",
-      "referer": "http://MainDomain/",
-      "rawHeaders": [
-        [
-          "Host",
-          "da.stagirite3.com:3020"
-        ],
-        [
-          "Connection",
-          "keep-alive"
-        ],
-        [
-          "User-Agent",
-          "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36"
-        ],
-        [
-          "Accept",
-          "application/json, text/plain, */*"
-        ],
-        [
-          "Origin",
-          "http://da.stagirite2.com:3020"
-        ],
-        [
-          "Referer",
-          "http://da.stagirite2.com:3020/"
-        ],
-        [
-          "Accept-Encoding",
-          "gzip, deflate"
-        ],
-        [
-          "Accept-Language",
-          "en-US,en;q=0.9"
-        ]
-      ]
-    },
-    {
-      "method": "GET",
-      "protocol": "http",
-      "domainType": "CrossDomain",
-      "originType": "cross-site",
-      "resourceType": "Fetch",
-      "isRedirect": false,
-      "pathname": "/http-xhr/fetch-nocustom-headers.json",
-      "referer": "http://MainDomain/",
-      "rawHeaders": [
-        [
-          "Host",
-          "da.stagirite3.com:3020"
-        ],
-        [
-          "Connection",
-          "keep-alive"
-        ],
-        [
-          "User-Agent",
-          "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36"
-        ],
-        [
-          "Accept",
-          "*/*"
-        ],
-        [
-          "Origin",
-          "http://da.stagirite2.com:3020"
-        ],
-        [
-          "Referer",
-          "http://da.stagirite2.com:3020/"
-        ],
-        [
-          "Accept-Encoding",
-          "gzip, deflate"
-        ],
-        [
-          "Accept-Language",
-          "en-US,en;q=0.9"
-        ]
-      ]
-    },
-    {
-      "method": "POST",
-      "protocol": "http",
-      "domainType": "CrossDomain",
-      "originType": "cross-site",
-      "resourceType": "Fetch",
-      "isRedirect": false,
-      "pathname": "/http-xhr/fetch-post-nocustom-headers.json",
-      "referer": "http://MainDomain/",
-      "rawHeaders": [
-        [
-          "Host",
-          "da.stagirite3.com:3020"
-        ],
-        [
-          "Connection",
-          "keep-alive"
-        ],
-        [
-          "Content-Length",
-          "83"
-        ],
-        [
-          "User-Agent",
-          "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36"
-        ],
-        [
-          "Content-Type",
-          "text/plain;charset=UTF-8"
-        ],
-        [
-          "Accept",
-          "*/*"
-        ],
-        [
-          "Origin",
-          "http://da.stagirite2.com:3020"
-        ],
-        [
-          "Referer",
-          "http://da.stagirite2.com:3020/"
-        ],
-        [
-          "Accept-Encoding",
-          "gzip, deflate"
-        ],
-        [
-          "Accept-Language",
-          "en-US,en;q=0.9"
-        ]
-      ]
-    },
-    {
-      "method": "POST",
-      "protocol": "http",
-      "domainType": "CrossDomain",
-      "originType": "cross-site",
-      "resourceType": "XHR",
-      "isRedirect": false,
-      "pathname": "/http-xhr/post-nocustom-headers.json",
-      "referer": "http://MainDomain/",
-      "rawHeaders": [
-        [
-          "Host",
-          "da.stagirite3.com:3020"
-        ],
-        [
-          "Connection",
-          "keep-alive"
-        ],
-        [
-          "Content-Length",
-          "83"
-        ],
-        [
-          "User-Agent",
-          "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36"
-        ],
-        [
-          "Accept",
-          "application/json, text/plain, */*"
-        ],
-        [
-          "Content-Type",
-          "application/x-www-form-urlencoded"
-        ],
-        [
-          "Origin",
-          "http://da.stagirite2.com:3020"
-        ],
-        [
-          "Referer",
-          "http://da.stagirite2.com:3020/"
-        ],
-        [
-          "Accept-Encoding",
-          "gzip, deflate"
-        ],
-        [
-          "Accept-Language",
-          "en-US,en;q=0.9"
-        ]
-      ]
-    },
-    {
-      "method": "OPTIONS",
-      "protocol": "http",
-      "domainType": "CrossDomain",
-      "originType": "cross-site",
-      "resourceType": "Preflight",
-      "isRedirect": false,
-      "pathname": "/http-xhr/fetch-custom-headers.json",
-      "referer": "http://MainDomain/",
-      "rawHeaders": [
-        [
-          "Host",
-          "da.stagirite3.com:3020"
-        ],
-        [
-          "Connection",
-          "keep-alive"
-        ],
-        [
-          "Accept",
-          "*/*"
-        ],
-        [
-          "Access-Control-Request-Method",
-          "GET"
-        ],
-        [
-          "Access-Control-Request-Headers",
-          "a0nqba2jyzk,x-header-sessionid,x-lower-sessionid"
-        ],
-        [
-          "Origin",
-          "http://da.stagirite2.com:3020"
-        ],
-        [
-          "User-Agent",
-          "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36"
-        ],
-        [
-          "Sec-Fetch-Mode",
-          "cors"
-        ],
-        [
-          "Referer",
-          "http://da.stagirite2.com:3020/"
-        ],
-        [
-          "Accept-Encoding",
-          "gzip, deflate"
-        ],
-        [
-          "Accept-Language",
-          "en-US,en;q=0.9"
-        ]
-      ]
-    },
-    {
-      "method": "GET",
-      "protocol": "http",
-      "domainType": "CrossDomain",
-      "originType": "cross-site",
-      "resourceType": "Fetch",
-      "isRedirect": false,
-      "pathname": "/http-xhr/fetch-custom-headers.json",
-      "referer": "http://MainDomain/",
-      "rawHeaders": [
-        [
-          "Host",
-          "da.stagirite3.com:3020"
-        ],
-        [
-          "Connection",
-          "keep-alive"
-        ],
-        [
-          "x-lower-sessionid",
-          "d687wgk798h"
-        ],
-        [
-          "User-Agent",
-          "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36"
-        ],
-        [
-          "X-HeaDer-sessionId",
-          "q4or56z2zy8"
-        ],
-        [
-          "a0nqba2jyzk",
-          "1"
-        ],
-        [
-          "Accept",
-          "*/*"
-        ],
-        [
-          "Origin",
-          "http://da.stagirite2.com:3020"
-        ],
-        [
-          "Referer",
-          "http://da.stagirite2.com:3020/"
-        ],
-        [
-          "Accept-Encoding",
-          "gzip, deflate"
-        ],
-        [
-          "Accept-Language",
-          "en-US,en;q=0.9"
-        ]
-      ]
-    },
-    {
-      "method": "OPTIONS",
-      "protocol": "http",
-      "domainType": "CrossDomain",
-      "originType": "cross-site",
-      "resourceType": "Preflight",
-      "isRedirect": false,
-      "pathname": "/http-xhr/axios-custom-headers.json",
-      "referer": "http://MainDomain/",
-      "rawHeaders": [
-        [
-          "Host",
-          "da.stagirite3.com:3020"
-        ],
-        [
-          "Connection",
-          "keep-alive"
-        ],
-        [
-          "Accept",
-          "*/*"
-        ],
-        [
-          "Access-Control-Request-Method",
-          "GET"
-        ],
-        [
-          "Access-Control-Request-Headers",
-          "kl43d4ifcia,x-header-sessionid,x-lower-sessionid"
-        ],
-        [
-          "Origin",
-          "http://da.stagirite2.com:3020"
-        ],
-        [
-          "User-Agent",
-          "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36"
-        ],
-        [
-          "Sec-Fetch-Mode",
-          "cors"
-        ],
-        [
-          "Referer",
-          "http://da.stagirite2.com:3020/"
-        ],
-        [
-          "Accept-Encoding",
-          "gzip, deflate"
-        ],
-        [
-          "Accept-Language",
-          "en-US,en;q=0.9"
-        ]
-      ]
-    },
-    {
-      "method": "GET",
-      "protocol": "http",
-      "domainType": "CrossDomain",
-      "originType": "cross-site",
-      "resourceType": "XHR",
-      "isRedirect": false,
-      "pathname": "/http-xhr/axios-custom-headers.json",
-      "referer": "http://MainDomain/",
-      "rawHeaders": [
-        [
-          "Host",
-          "da.stagirite3.com:3020"
-        ],
-        [
-          "Connection",
-          "keep-alive"
-        ],
-        [
-          "x-lower-sessionid",
-          "c8whlo5wn1s"
-        ],
-        [
-          "User-Agent",
-          "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36"
-        ],
-        [
-          "Accept",
-          "application/json, text/plain, */*"
-        ],
-        [
-          "X-HeaDer-sessionId",
-          "jsg8xe8x8wr"
-        ],
-        [
-          "kl43d4ifcia",
-          "1"
-        ],
-        [
-          "Origin",
-          "http://da.stagirite2.com:3020"
-        ],
-        [
-          "Referer",
-          "http://da.stagirite2.com:3020/"
-        ],
-        [
-          "Accept-Encoding",
-          "gzip, deflate"
-        ],
-        [
-          "Accept-Language",
-          "en-US,en;q=0.9"
-        ]
-      ]
-    },
-    {
-      "method": "OPTIONS",
-      "protocol": "http",
-      "domainType": "CrossDomain",
-      "originType": "cross-site",
-      "resourceType": "Preflight",
-      "isRedirect": false,
-      "pathname": "/http-xhr/fetch-post-custom-headers.json",
-      "referer": "http://MainDomain/",
-      "rawHeaders": [
-        [
-          "Host",
-          "da.stagirite3.com:3020"
-        ],
-        [
-          "Connection",
-          "keep-alive"
-        ],
-        [
-          "Accept",
-          "*/*"
-        ],
-        [
-          "Access-Control-Request-Method",
-          "POST"
-        ],
-        [
-          "Access-Control-Request-Headers",
-          "1k3vuuw597e,x-header-sessionid,x-lower-sessionid"
-        ],
-        [
-          "Origin",
-          "http://da.stagirite2.com:3020"
-        ],
-        [
-          "User-Agent",
-          "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36"
-        ],
-        [
-          "Sec-Fetch-Mode",
-          "cors"
-        ],
-        [
-          "Referer",
-          "http://da.stagirite2.com:3020/"
-        ],
-        [
-          "Accept-Encoding",
-          "gzip, deflate"
-        ],
-        [
-          "Accept-Language",
-          "en-US,en;q=0.9"
-        ]
-      ]
-    },
-    {
-      "method": "POST",
-      "protocol": "http",
-      "domainType": "CrossDomain",
-      "originType": "cross-site",
-      "resourceType": "Fetch",
-      "isRedirect": false,
-      "pathname": "/http-xhr/fetch-post-custom-headers.json",
-      "referer": "http://MainDomain/",
-      "rawHeaders": [
-        [
-          "Host",
-          "da.stagirite3.com:3020"
-        ],
-        [
-          "Connection",
-          "keep-alive"
-        ],
-        [
-          "Content-Length",
           "85"
         ],
         [
-          "1k3vuuw597e",
+          "x-lower-sessionid",
+          "u06i8boukep"
+        ],
+        [
+          "User-Agent",
+          "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36"
+        ],
+        [
+          "Accept",
+          "application/json, text/plain, */*"
+        ],
+        [
+          "X-HeaDer-sessionId",
+          "mfpy1ss9bl9"
+        ],
+        [
+          "Content-Type",
+          "application/x-www-form-urlencoded"
+        ],
+        [
+          "un4gz3ocoyp",
+          "1"
+        ],
+        [
+          "Origin",
+          "http://da.stagirite2.com:3020"
+        ],
+        [
+          "Referer",
+          "http://da.stagirite2.com:3020/"
+        ],
+        [
+          "Accept-Encoding",
+          "gzip, deflate"
+        ],
+        [
+          "Accept-Language",
+          "en-US,en;q=0.9"
+        ]
+      ]
+    },
+    {
+      "method": "GET",
+      "protocol": "http",
+      "domainType": "CrossDomain",
+      "originType": "cross-site",
+      "resourceType": "XHR",
+      "isRedirect": false,
+      "pathname": "/http-xhr/axios-nocustom-headers.json",
+      "referer": "http://MainDomain/",
+      "rawHeaders": [
+        [
+          "Host",
+          "da.stagirite3.com:3020"
+        ],
+        [
+          "Connection",
+          "keep-alive"
+        ],
+        [
+          "User-Agent",
+          "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36"
+        ],
+        [
+          "Accept",
+          "application/json, text/plain, */*"
+        ],
+        [
+          "Origin",
+          "http://da.stagirite2.com:3020"
+        ],
+        [
+          "Referer",
+          "http://da.stagirite2.com:3020/"
+        ],
+        [
+          "Accept-Encoding",
+          "gzip, deflate"
+        ],
+        [
+          "Accept-Language",
+          "en-US,en;q=0.9"
+        ]
+      ]
+    },
+    {
+      "method": "GET",
+      "protocol": "http",
+      "domainType": "CrossDomain",
+      "originType": "cross-site",
+      "resourceType": "Fetch",
+      "isRedirect": false,
+      "pathname": "/http-xhr/fetch-nocustom-headers.json",
+      "referer": "http://MainDomain/",
+      "rawHeaders": [
+        [
+          "Host",
+          "da.stagirite3.com:3020"
+        ],
+        [
+          "Connection",
+          "keep-alive"
+        ],
+        [
+          "User-Agent",
+          "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36"
+        ],
+        [
+          "Accept",
+          "*/*"
+        ],
+        [
+          "Origin",
+          "http://da.stagirite2.com:3020"
+        ],
+        [
+          "Referer",
+          "http://da.stagirite2.com:3020/"
+        ],
+        [
+          "Accept-Encoding",
+          "gzip, deflate"
+        ],
+        [
+          "Accept-Language",
+          "en-US,en;q=0.9"
+        ]
+      ]
+    },
+    {
+      "method": "POST",
+      "protocol": "http",
+      "domainType": "CrossDomain",
+      "originType": "cross-site",
+      "resourceType": "Fetch",
+      "isRedirect": false,
+      "pathname": "/http-xhr/fetch-post-nocustom-headers.json",
+      "referer": "http://MainDomain/",
+      "rawHeaders": [
+        [
+          "Host",
+          "da.stagirite3.com:3020"
+        ],
+        [
+          "Connection",
+          "keep-alive"
+        ],
+        [
+          "Content-Length",
+          "83"
+        ],
+        [
+          "User-Agent",
+          "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36"
+        ],
+        [
+          "Content-Type",
+          "text/plain;charset=UTF-8"
+        ],
+        [
+          "Accept",
+          "*/*"
+        ],
+        [
+          "Origin",
+          "http://da.stagirite2.com:3020"
+        ],
+        [
+          "Referer",
+          "http://da.stagirite2.com:3020/"
+        ],
+        [
+          "Accept-Encoding",
+          "gzip, deflate"
+        ],
+        [
+          "Accept-Language",
+          "en-US,en;q=0.9"
+        ]
+      ]
+    },
+    {
+      "method": "POST",
+      "protocol": "http",
+      "domainType": "CrossDomain",
+      "originType": "cross-site",
+      "resourceType": "XHR",
+      "isRedirect": false,
+      "pathname": "/http-xhr/post-nocustom-headers.json",
+      "referer": "http://MainDomain/",
+      "rawHeaders": [
+        [
+          "Host",
+          "da.stagirite3.com:3020"
+        ],
+        [
+          "Connection",
+          "keep-alive"
+        ],
+        [
+          "Content-Length",
+          "84"
+        ],
+        [
+          "User-Agent",
+          "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36"
+        ],
+        [
+          "Accept",
+          "application/json, text/plain, */*"
+        ],
+        [
+          "Content-Type",
+          "application/x-www-form-urlencoded"
+        ],
+        [
+          "Origin",
+          "http://da.stagirite2.com:3020"
+        ],
+        [
+          "Referer",
+          "http://da.stagirite2.com:3020/"
+        ],
+        [
+          "Accept-Encoding",
+          "gzip, deflate"
+        ],
+        [
+          "Accept-Language",
+          "en-US,en;q=0.9"
+        ]
+      ]
+    },
+    {
+      "method": "OPTIONS",
+      "protocol": "http",
+      "domainType": "CrossDomain",
+      "originType": "cross-site",
+      "resourceType": "Preflight",
+      "isRedirect": false,
+      "pathname": "/http-xhr/fetch-custom-headers.json",
+      "referer": "http://MainDomain/",
+      "rawHeaders": [
+        [
+          "Host",
+          "da.stagirite3.com:3020"
+        ],
+        [
+          "Connection",
+          "keep-alive"
+        ],
+        [
+          "Accept",
+          "*/*"
+        ],
+        [
+          "Access-Control-Request-Method",
+          "GET"
+        ],
+        [
+          "Access-Control-Request-Headers",
+          "57x3ynndh1n,x-header-sessionid,x-lower-sessionid"
+        ],
+        [
+          "Origin",
+          "http://da.stagirite2.com:3020"
+        ],
+        [
+          "User-Agent",
+          "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36"
+        ],
+        [
+          "Sec-Fetch-Mode",
+          "cors"
+        ],
+        [
+          "Referer",
+          "http://da.stagirite2.com:3020/"
+        ],
+        [
+          "Accept-Encoding",
+          "gzip, deflate"
+        ],
+        [
+          "Accept-Language",
+          "en-US,en;q=0.9"
+        ]
+      ]
+    },
+    {
+      "method": "GET",
+      "protocol": "http",
+      "domainType": "CrossDomain",
+      "originType": "cross-site",
+      "resourceType": "Fetch",
+      "isRedirect": false,
+      "pathname": "/http-xhr/fetch-custom-headers.json",
+      "referer": "http://MainDomain/",
+      "rawHeaders": [
+        [
+          "Host",
+          "da.stagirite3.com:3020"
+        ],
+        [
+          "Connection",
+          "keep-alive"
+        ],
+        [
+          "57x3ynndh1n",
           "1"
         ],
         [
           "x-lower-sessionid",
-          "dxe0mrpvize"
+          "1z3xkdrblys"
         ],
         [
           "User-Agent",
@@ -1581,11 +1353,239 @@
         ],
         [
           "X-HeaDer-sessionId",
-          "dannse8dqu"
+          "ajw6ib87ren"
+        ],
+        [
+          "Accept",
+          "*/*"
+        ],
+        [
+          "Origin",
+          "http://da.stagirite2.com:3020"
+        ],
+        [
+          "Referer",
+          "http://da.stagirite2.com:3020/"
+        ],
+        [
+          "Accept-Encoding",
+          "gzip, deflate"
+        ],
+        [
+          "Accept-Language",
+          "en-US,en;q=0.9"
+        ]
+      ]
+    },
+    {
+      "method": "OPTIONS",
+      "protocol": "http",
+      "domainType": "CrossDomain",
+      "originType": "cross-site",
+      "resourceType": "Preflight",
+      "isRedirect": false,
+      "pathname": "/http-xhr/axios-custom-headers.json",
+      "referer": "http://MainDomain/",
+      "rawHeaders": [
+        [
+          "Host",
+          "da.stagirite3.com:3020"
+        ],
+        [
+          "Connection",
+          "keep-alive"
+        ],
+        [
+          "Accept",
+          "*/*"
+        ],
+        [
+          "Access-Control-Request-Method",
+          "GET"
+        ],
+        [
+          "Access-Control-Request-Headers",
+          "c02zhvz34zk,x-header-sessionid,x-lower-sessionid"
+        ],
+        [
+          "Origin",
+          "http://da.stagirite2.com:3020"
+        ],
+        [
+          "User-Agent",
+          "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36"
+        ],
+        [
+          "Sec-Fetch-Mode",
+          "cors"
+        ],
+        [
+          "Referer",
+          "http://da.stagirite2.com:3020/"
+        ],
+        [
+          "Accept-Encoding",
+          "gzip, deflate"
+        ],
+        [
+          "Accept-Language",
+          "en-US,en;q=0.9"
+        ]
+      ]
+    },
+    {
+      "method": "GET",
+      "protocol": "http",
+      "domainType": "CrossDomain",
+      "originType": "cross-site",
+      "resourceType": "XHR",
+      "isRedirect": false,
+      "pathname": "/http-xhr/axios-custom-headers.json",
+      "referer": "http://MainDomain/",
+      "rawHeaders": [
+        [
+          "Host",
+          "da.stagirite3.com:3020"
+        ],
+        [
+          "Connection",
+          "keep-alive"
+        ],
+        [
+          "x-lower-sessionid",
+          "3w5i9fd7n3t"
+        ],
+        [
+          "c02zhvz34zk",
+          "1"
+        ],
+        [
+          "Accept",
+          "application/json, text/plain, */*"
+        ],
+        [
+          "X-HeaDer-sessionId",
+          "rs0ycq7ideq"
+        ],
+        [
+          "User-Agent",
+          "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36"
+        ],
+        [
+          "Origin",
+          "http://da.stagirite2.com:3020"
+        ],
+        [
+          "Referer",
+          "http://da.stagirite2.com:3020/"
+        ],
+        [
+          "Accept-Encoding",
+          "gzip, deflate"
+        ],
+        [
+          "Accept-Language",
+          "en-US,en;q=0.9"
+        ]
+      ]
+    },
+    {
+      "method": "OPTIONS",
+      "protocol": "http",
+      "domainType": "CrossDomain",
+      "originType": "cross-site",
+      "resourceType": "Preflight",
+      "isRedirect": false,
+      "pathname": "/http-xhr/fetch-post-custom-headers.json",
+      "referer": "http://MainDomain/",
+      "rawHeaders": [
+        [
+          "Host",
+          "da.stagirite3.com:3020"
+        ],
+        [
+          "Connection",
+          "keep-alive"
+        ],
+        [
+          "Accept",
+          "*/*"
+        ],
+        [
+          "Access-Control-Request-Method",
+          "POST"
+        ],
+        [
+          "Access-Control-Request-Headers",
+          "07qgp7r9k37i,x-header-sessionid,x-lower-sessionid"
+        ],
+        [
+          "Origin",
+          "http://da.stagirite2.com:3020"
+        ],
+        [
+          "User-Agent",
+          "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36"
+        ],
+        [
+          "Sec-Fetch-Mode",
+          "cors"
+        ],
+        [
+          "Referer",
+          "http://da.stagirite2.com:3020/"
+        ],
+        [
+          "Accept-Encoding",
+          "gzip, deflate"
+        ],
+        [
+          "Accept-Language",
+          "en-US,en;q=0.9"
+        ]
+      ]
+    },
+    {
+      "method": "POST",
+      "protocol": "http",
+      "domainType": "CrossDomain",
+      "originType": "cross-site",
+      "resourceType": "Fetch",
+      "isRedirect": false,
+      "pathname": "/http-xhr/fetch-post-custom-headers.json",
+      "referer": "http://MainDomain/",
+      "rawHeaders": [
+        [
+          "Host",
+          "da.stagirite3.com:3020"
+        ],
+        [
+          "Connection",
+          "keep-alive"
+        ],
+        [
+          "Content-Length",
+          "84"
+        ],
+        [
+          "x-lower-sessionid",
+          "k5ptxqacyj9"
+        ],
+        [
+          "User-Agent",
+          "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36"
+        ],
+        [
+          "X-HeaDer-sessionId",
+          "gpf05gvzth"
         ],
         [
           "Content-Type",
           "text/plain;charset=UTF-8"
+        ],
+        [
+          "07qgp7r9k37i",
+          "1"
         ],
         [
           "Accept",
@@ -1637,7 +1637,7 @@
         ],
         [
           "Access-Control-Request-Headers",
-          "32gs059sfnr,x-header-sessionid,x-lower-sessionid"
+          "2dvvm2vjll8,x-header-sessionid,x-lower-sessionid"
         ],
         [
           "Origin",
@@ -1685,11 +1685,15 @@
         ],
         [
           "Content-Length",
-          "84"
+          "82"
         ],
         [
           "x-lower-sessionid",
-          "thbgoh0s07"
+          "k9z0h7zoopk"
+        ],
+        [
+          "2dvvm2vjll8",
+          "1"
         ],
         [
           "User-Agent",
@@ -1701,15 +1705,11 @@
         ],
         [
           "X-HeaDer-sessionId",
-          "ff8ivicf0zg"
+          "v2sunylqro"
         ],
         [
           "Content-Type",
           "application/x-www-form-urlencoded"
-        ],
-        [
-          "32gs059sfnr",
-          "1"
         ],
         [
           "Origin",
@@ -1877,7 +1877,7 @@
         ],
         [
           "Content-Length",
-          "84"
+          "83"
         ],
         [
           "sec-ch-ua-platform",
@@ -1953,7 +1953,7 @@
         ],
         [
           "Content-Length",
-          "85"
+          "83"
         ],
         [
           "sec-ch-ua-platform",
@@ -2028,24 +2028,24 @@
           "keep-alive"
         ],
         [
-          "6sjb4j79bi4",
-          "1"
-        ],
-        [
           "sec-ch-ua-platform",
           "\"macOS\""
         ],
         [
           "x-lower-sessionid",
-          "ygmcqz3uh1"
+          "3bdu385qcyw"
         ],
         [
           "User-Agent",
           "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36"
         ],
         [
+          "a8t609si49",
+          "1"
+        ],
+        [
           "X-HeaDer-sessionId",
-          "n1mbhyfibve"
+          "u3mf4tpqhiq"
         ],
         [
           "sec-ch-ua",
@@ -2109,7 +2109,7 @@
         ],
         [
           "X-HeaDer-sessionId",
-          "lpnn1l4n5vk"
+          "76a0m7ykryb"
         ],
         [
           "sec-ch-ua",
@@ -2120,12 +2120,12 @@
           "?0"
         ],
         [
-          "hi99zcq3evg",
-          "1"
+          "x-lower-sessionid",
+          "0nf5j8wlhyog"
         ],
         [
-          "x-lower-sessionid",
-          "g6dwuz5zk89"
+          "cqphzq2g9rq",
+          "1"
         ],
         [
           "User-Agent",
@@ -2181,15 +2181,19 @@
         ],
         [
           "Content-Length",
-          "83"
+          "84"
         ],
         [
           "sec-ch-ua-platform",
           "\"macOS\""
         ],
         [
+          "7737zc14io4",
+          "1"
+        ],
+        [
           "X-HeaDer-sessionId",
-          "zx874v8h05o"
+          "e7bu2irqw4"
         ],
         [
           "sec-ch-ua",
@@ -2201,7 +2205,7 @@
         ],
         [
           "x-lower-sessionid",
-          "ixlab0aeo8p"
+          "inb1m45ca78"
         ],
         [
           "User-Agent",
@@ -2210,10 +2214,6 @@
         [
           "Content-Type",
           "text/plain;charset=UTF-8"
-        ],
-        [
-          "5r1xs0s46e",
-          "1"
         ],
         [
           "Accept",
@@ -2272,16 +2272,12 @@
           "83"
         ],
         [
-          "mn1z6kwp8lo",
-          "1"
-        ],
-        [
           "sec-ch-ua-platform",
           "\"macOS\""
         ],
         [
           "X-HeaDer-sessionId",
-          "2f6m2wn4g6d"
+          "173dmz6awac"
         ],
         [
           "sec-ch-ua",
@@ -2293,7 +2289,11 @@
         ],
         [
           "x-lower-sessionid",
-          "aeafk1moqlo"
+          "iin9oj20xm"
+        ],
+        [
+          "eu3yp8i0ttr",
+          "1"
         ],
         [
           "User-Agent",
@@ -2493,7 +2493,7 @@
         ],
         [
           "Content-Length",
-          "83"
+          "82"
         ],
         [
           "sec-ch-ua-platform",
@@ -2562,1314 +2562,6 @@
         [
           "Host",
           "sub.da.stagirite2.com:3021"
-        ],
-        [
-          "Connection",
-          "keep-alive"
-        ],
-        [
-          "Content-Length",
-          "84"
-        ],
-        [
-          "sec-ch-ua-platform",
-          "\"macOS\""
-        ],
-        [
-          "User-Agent",
-          "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36"
-        ],
-        [
-          "Accept",
-          "application/json, text/plain, */*"
-        ],
-        [
-          "sec-ch-ua",
-          "\"Chromium\";v=\"158\", \"Not.A/Brand\";v=\"24\", \"Google Chrome\";v=\"158\""
-        ],
-        [
-          "Content-Type",
-          "application/x-www-form-urlencoded"
-        ],
-        [
-          "sec-ch-ua-mobile",
-          "?0"
-        ],
-        [
-          "Origin",
-          "https://da.stagirite2.com:3021"
-        ],
-        [
-          "Sec-Fetch-Site",
-          "same-site"
-        ],
-        [
-          "Sec-Fetch-Mode",
-          "cors"
-        ],
-        [
-          "Sec-Fetch-Dest",
-          "empty"
-        ],
-        [
-          "Referer",
-          "https://da.stagirite2.com:3021/"
-        ],
-        [
-          "Accept-Encoding",
-          "gzip, deflate, br, zstd"
-        ],
-        [
-          "Accept-Language",
-          "en-US,en;q=0.9"
-        ]
-      ]
-    },
-    {
-      "method": "OPTIONS",
-      "protocol": "https",
-      "domainType": "SubDomain",
-      "originType": "same-site",
-      "resourceType": "Preflight",
-      "isRedirect": false,
-      "pathname": "/http-xhr/fetch-custom-headers.json",
-      "referer": "https://MainDomain/",
-      "rawHeaders": [
-        [
-          "Host",
-          "sub.da.stagirite2.com:3021"
-        ],
-        [
-          "Connection",
-          "keep-alive"
-        ],
-        [
-          "Accept",
-          "*/*"
-        ],
-        [
-          "Access-Control-Request-Method",
-          "GET"
-        ],
-        [
-          "Access-Control-Request-Headers",
-          "oaqlp80mtxr,x-header-sessionid,x-lower-sessionid"
-        ],
-        [
-          "Origin",
-          "https://da.stagirite2.com:3021"
-        ],
-        [
-          "User-Agent",
-          "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36"
-        ],
-        [
-          "Sec-Fetch-Mode",
-          "cors"
-        ],
-        [
-          "Sec-Fetch-Site",
-          "same-site"
-        ],
-        [
-          "Sec-Fetch-Dest",
-          "empty"
-        ],
-        [
-          "Referer",
-          "https://da.stagirite2.com:3021/"
-        ],
-        [
-          "Accept-Encoding",
-          "gzip, deflate, br, zstd"
-        ],
-        [
-          "Accept-Language",
-          "en-US,en;q=0.9"
-        ]
-      ]
-    },
-    {
-      "method": "GET",
-      "protocol": "https",
-      "domainType": "SubDomain",
-      "originType": "same-site",
-      "resourceType": "Fetch",
-      "isRedirect": false,
-      "pathname": "/http-xhr/fetch-custom-headers.json",
-      "referer": "https://MainDomain/",
-      "rawHeaders": [
-        [
-          "Host",
-          "sub.da.stagirite2.com:3021"
-        ],
-        [
-          "Connection",
-          "keep-alive"
-        ],
-        [
-          "sec-ch-ua-platform",
-          "\"macOS\""
-        ],
-        [
-          "x-lower-sessionid",
-          "0zrso15x86w9"
-        ],
-        [
-          "User-Agent",
-          "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36"
-        ],
-        [
-          "X-HeaDer-sessionId",
-          "y4x0wz4g9u8"
-        ],
-        [
-          "sec-ch-ua",
-          "\"Chromium\";v=\"158\", \"Not.A/Brand\";v=\"24\", \"Google Chrome\";v=\"158\""
-        ],
-        [
-          "oaqlp80mtxr",
-          "1"
-        ],
-        [
-          "sec-ch-ua-mobile",
-          "?0"
-        ],
-        [
-          "Accept",
-          "*/*"
-        ],
-        [
-          "Origin",
-          "https://da.stagirite2.com:3021"
-        ],
-        [
-          "Sec-Fetch-Site",
-          "same-site"
-        ],
-        [
-          "Sec-Fetch-Mode",
-          "cors"
-        ],
-        [
-          "Sec-Fetch-Dest",
-          "empty"
-        ],
-        [
-          "Referer",
-          "https://da.stagirite2.com:3021/"
-        ],
-        [
-          "Accept-Encoding",
-          "gzip, deflate, br, zstd"
-        ],
-        [
-          "Accept-Language",
-          "en-US,en;q=0.9"
-        ]
-      ]
-    },
-    {
-      "method": "OPTIONS",
-      "protocol": "https",
-      "domainType": "SubDomain",
-      "originType": "same-site",
-      "resourceType": "Preflight",
-      "isRedirect": false,
-      "pathname": "/http-xhr/axios-custom-headers.json",
-      "referer": "https://MainDomain/",
-      "rawHeaders": [
-        [
-          "Host",
-          "sub.da.stagirite2.com:3021"
-        ],
-        [
-          "Connection",
-          "keep-alive"
-        ],
-        [
-          "Accept",
-          "*/*"
-        ],
-        [
-          "Access-Control-Request-Method",
-          "GET"
-        ],
-        [
-          "Access-Control-Request-Headers",
-          "x-header-sessionid,x-lower-sessionid,z7dzol9cswh"
-        ],
-        [
-          "Origin",
-          "https://da.stagirite2.com:3021"
-        ],
-        [
-          "User-Agent",
-          "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36"
-        ],
-        [
-          "Sec-Fetch-Mode",
-          "cors"
-        ],
-        [
-          "Sec-Fetch-Site",
-          "same-site"
-        ],
-        [
-          "Sec-Fetch-Dest",
-          "empty"
-        ],
-        [
-          "Referer",
-          "https://da.stagirite2.com:3021/"
-        ],
-        [
-          "Accept-Encoding",
-          "gzip, deflate, br, zstd"
-        ],
-        [
-          "Accept-Language",
-          "en-US,en;q=0.9"
-        ]
-      ]
-    },
-    {
-      "method": "GET",
-      "protocol": "https",
-      "domainType": "SubDomain",
-      "originType": "same-site",
-      "resourceType": "XHR",
-      "isRedirect": false,
-      "pathname": "/http-xhr/axios-custom-headers.json",
-      "referer": "https://MainDomain/",
-      "rawHeaders": [
-        [
-          "Host",
-          "sub.da.stagirite2.com:3021"
-        ],
-        [
-          "Connection",
-          "keep-alive"
-        ],
-        [
-          "sec-ch-ua-platform",
-          "\"macOS\""
-        ],
-        [
-          "z7dzol9cswh",
-          "1"
-        ],
-        [
-          "X-HeaDer-sessionId",
-          "xegoj2nuchp"
-        ],
-        [
-          "sec-ch-ua",
-          "\"Chromium\";v=\"158\", \"Not.A/Brand\";v=\"24\", \"Google Chrome\";v=\"158\""
-        ],
-        [
-          "sec-ch-ua-mobile",
-          "?0"
-        ],
-        [
-          "x-lower-sessionid",
-          "kfthqanj84"
-        ],
-        [
-          "User-Agent",
-          "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36"
-        ],
-        [
-          "Accept",
-          "application/json, text/plain, */*"
-        ],
-        [
-          "Origin",
-          "https://da.stagirite2.com:3021"
-        ],
-        [
-          "Sec-Fetch-Site",
-          "same-site"
-        ],
-        [
-          "Sec-Fetch-Mode",
-          "cors"
-        ],
-        [
-          "Sec-Fetch-Dest",
-          "empty"
-        ],
-        [
-          "Referer",
-          "https://da.stagirite2.com:3021/"
-        ],
-        [
-          "Accept-Encoding",
-          "gzip, deflate, br, zstd"
-        ],
-        [
-          "Accept-Language",
-          "en-US,en;q=0.9"
-        ]
-      ]
-    },
-    {
-      "method": "OPTIONS",
-      "protocol": "https",
-      "domainType": "SubDomain",
-      "originType": "same-site",
-      "resourceType": "Preflight",
-      "isRedirect": false,
-      "pathname": "/http-xhr/fetch-post-custom-headers.json",
-      "referer": "https://MainDomain/",
-      "rawHeaders": [
-        [
-          "Host",
-          "sub.da.stagirite2.com:3021"
-        ],
-        [
-          "Connection",
-          "keep-alive"
-        ],
-        [
-          "Accept",
-          "*/*"
-        ],
-        [
-          "Access-Control-Request-Method",
-          "POST"
-        ],
-        [
-          "Access-Control-Request-Headers",
-          "cmazxarroek,x-header-sessionid,x-lower-sessionid"
-        ],
-        [
-          "Origin",
-          "https://da.stagirite2.com:3021"
-        ],
-        [
-          "User-Agent",
-          "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36"
-        ],
-        [
-          "Sec-Fetch-Mode",
-          "cors"
-        ],
-        [
-          "Sec-Fetch-Site",
-          "same-site"
-        ],
-        [
-          "Sec-Fetch-Dest",
-          "empty"
-        ],
-        [
-          "Referer",
-          "https://da.stagirite2.com:3021/"
-        ],
-        [
-          "Accept-Encoding",
-          "gzip, deflate, br, zstd"
-        ],
-        [
-          "Accept-Language",
-          "en-US,en;q=0.9"
-        ]
-      ]
-    },
-    {
-      "method": "POST",
-      "protocol": "https",
-      "domainType": "SubDomain",
-      "originType": "same-site",
-      "resourceType": "Fetch",
-      "isRedirect": false,
-      "pathname": "/http-xhr/fetch-post-custom-headers.json",
-      "referer": "https://MainDomain/",
-      "rawHeaders": [
-        [
-          "Host",
-          "sub.da.stagirite2.com:3021"
-        ],
-        [
-          "Connection",
-          "keep-alive"
-        ],
-        [
-          "Content-Length",
-          "84"
-        ],
-        [
-          "sec-ch-ua-platform",
-          "\"macOS\""
-        ],
-        [
-          "cmazxarroek",
-          "1"
-        ],
-        [
-          "X-HeaDer-sessionId",
-          "sq4exqhciyp"
-        ],
-        [
-          "sec-ch-ua",
-          "\"Chromium\";v=\"158\", \"Not.A/Brand\";v=\"24\", \"Google Chrome\";v=\"158\""
-        ],
-        [
-          "sec-ch-ua-mobile",
-          "?0"
-        ],
-        [
-          "x-lower-sessionid",
-          "tfaxe7gktw"
-        ],
-        [
-          "User-Agent",
-          "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36"
-        ],
-        [
-          "Content-Type",
-          "text/plain;charset=UTF-8"
-        ],
-        [
-          "Accept",
-          "*/*"
-        ],
-        [
-          "Origin",
-          "https://da.stagirite2.com:3021"
-        ],
-        [
-          "Sec-Fetch-Site",
-          "same-site"
-        ],
-        [
-          "Sec-Fetch-Mode",
-          "cors"
-        ],
-        [
-          "Sec-Fetch-Dest",
-          "empty"
-        ],
-        [
-          "Referer",
-          "https://da.stagirite2.com:3021/"
-        ],
-        [
-          "Accept-Encoding",
-          "gzip, deflate, br, zstd"
-        ],
-        [
-          "Accept-Language",
-          "en-US,en;q=0.9"
-        ]
-      ]
-    },
-    {
-      "method": "OPTIONS",
-      "protocol": "https",
-      "domainType": "SubDomain",
-      "originType": "same-site",
-      "resourceType": "Preflight",
-      "isRedirect": false,
-      "pathname": "/http-xhr/post-custom-headers.json",
-      "referer": "https://MainDomain/",
-      "rawHeaders": [
-        [
-          "Host",
-          "sub.da.stagirite2.com:3021"
-        ],
-        [
-          "Connection",
-          "keep-alive"
-        ],
-        [
-          "Accept",
-          "*/*"
-        ],
-        [
-          "Access-Control-Request-Method",
-          "POST"
-        ],
-        [
-          "Access-Control-Request-Headers",
-          "6og8ur7hnf3,x-header-sessionid,x-lower-sessionid"
-        ],
-        [
-          "Origin",
-          "https://da.stagirite2.com:3021"
-        ],
-        [
-          "User-Agent",
-          "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36"
-        ],
-        [
-          "Sec-Fetch-Mode",
-          "cors"
-        ],
-        [
-          "Sec-Fetch-Site",
-          "same-site"
-        ],
-        [
-          "Sec-Fetch-Dest",
-          "empty"
-        ],
-        [
-          "Referer",
-          "https://da.stagirite2.com:3021/"
-        ],
-        [
-          "Accept-Encoding",
-          "gzip, deflate, br, zstd"
-        ],
-        [
-          "Accept-Language",
-          "en-US,en;q=0.9"
-        ]
-      ]
-    },
-    {
-      "method": "POST",
-      "protocol": "https",
-      "domainType": "SubDomain",
-      "originType": "same-site",
-      "resourceType": "XHR",
-      "isRedirect": false,
-      "pathname": "/http-xhr/post-custom-headers.json",
-      "referer": "https://MainDomain/",
-      "rawHeaders": [
-        [
-          "Host",
-          "sub.da.stagirite2.com:3021"
-        ],
-        [
-          "Connection",
-          "keep-alive"
-        ],
-        [
-          "Content-Length",
-          "84"
-        ],
-        [
-          "6og8ur7hnf3",
-          "1"
-        ],
-        [
-          "sec-ch-ua-platform",
-          "\"macOS\""
-        ],
-        [
-          "X-HeaDer-sessionId",
-          "8mnhpjsfke6"
-        ],
-        [
-          "sec-ch-ua",
-          "\"Chromium\";v=\"158\", \"Not.A/Brand\";v=\"24\", \"Google Chrome\";v=\"158\""
-        ],
-        [
-          "sec-ch-ua-mobile",
-          "?0"
-        ],
-        [
-          "x-lower-sessionid",
-          "ybquxqdrf"
-        ],
-        [
-          "User-Agent",
-          "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36"
-        ],
-        [
-          "Accept",
-          "application/json, text/plain, */*"
-        ],
-        [
-          "Content-Type",
-          "application/x-www-form-urlencoded"
-        ],
-        [
-          "Origin",
-          "https://da.stagirite2.com:3021"
-        ],
-        [
-          "Sec-Fetch-Site",
-          "same-site"
-        ],
-        [
-          "Sec-Fetch-Mode",
-          "cors"
-        ],
-        [
-          "Sec-Fetch-Dest",
-          "empty"
-        ],
-        [
-          "Referer",
-          "https://da.stagirite2.com:3021/"
-        ],
-        [
-          "Accept-Encoding",
-          "gzip, deflate, br, zstd"
-        ],
-        [
-          "Accept-Language",
-          "en-US,en;q=0.9"
-        ]
-      ]
-    },
-    {
-      "method": "GET",
-      "protocol": "https",
-      "domainType": "CrossDomain",
-      "originType": "cross-site",
-      "resourceType": "XHR",
-      "isRedirect": false,
-      "pathname": "/http-xhr/axios-nocustom-headers.json",
-      "referer": "https://MainDomain/",
-      "rawHeaders": [
-        [
-          "Host",
-          "da.stagirite3.com:3021"
-        ],
-        [
-          "Connection",
-          "keep-alive"
-        ],
-        [
-          "sec-ch-ua-platform",
-          "\"macOS\""
-        ],
-        [
-          "User-Agent",
-          "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36"
-        ],
-        [
-          "Accept",
-          "application/json, text/plain, */*"
-        ],
-        [
-          "sec-ch-ua",
-          "\"Chromium\";v=\"158\", \"Not.A/Brand\";v=\"24\", \"Google Chrome\";v=\"158\""
-        ],
-        [
-          "sec-ch-ua-mobile",
-          "?0"
-        ],
-        [
-          "Origin",
-          "https://da.stagirite2.com:3021"
-        ],
-        [
-          "Sec-Fetch-Site",
-          "cross-site"
-        ],
-        [
-          "Sec-Fetch-Mode",
-          "cors"
-        ],
-        [
-          "Sec-Fetch-Dest",
-          "empty"
-        ],
-        [
-          "Referer",
-          "https://da.stagirite2.com:3021/"
-        ],
-        [
-          "Accept-Encoding",
-          "gzip, deflate, br, zstd"
-        ],
-        [
-          "Accept-Language",
-          "en-US,en;q=0.9"
-        ]
-      ]
-    },
-    {
-      "method": "GET",
-      "protocol": "https",
-      "domainType": "CrossDomain",
-      "originType": "cross-site",
-      "resourceType": "Fetch",
-      "isRedirect": false,
-      "pathname": "/http-xhr/fetch-nocustom-headers.json",
-      "referer": "https://MainDomain/",
-      "rawHeaders": [
-        [
-          "Host",
-          "da.stagirite3.com:3021"
-        ],
-        [
-          "Connection",
-          "keep-alive"
-        ],
-        [
-          "sec-ch-ua-platform",
-          "\"macOS\""
-        ],
-        [
-          "User-Agent",
-          "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36"
-        ],
-        [
-          "sec-ch-ua",
-          "\"Chromium\";v=\"158\", \"Not.A/Brand\";v=\"24\", \"Google Chrome\";v=\"158\""
-        ],
-        [
-          "sec-ch-ua-mobile",
-          "?0"
-        ],
-        [
-          "Accept",
-          "*/*"
-        ],
-        [
-          "Origin",
-          "https://da.stagirite2.com:3021"
-        ],
-        [
-          "Sec-Fetch-Site",
-          "cross-site"
-        ],
-        [
-          "Sec-Fetch-Mode",
-          "cors"
-        ],
-        [
-          "Sec-Fetch-Dest",
-          "empty"
-        ],
-        [
-          "Referer",
-          "https://da.stagirite2.com:3021/"
-        ],
-        [
-          "Accept-Encoding",
-          "gzip, deflate, br, zstd"
-        ],
-        [
-          "Accept-Language",
-          "en-US,en;q=0.9"
-        ]
-      ]
-    },
-    {
-      "method": "POST",
-      "protocol": "https",
-      "domainType": "CrossDomain",
-      "originType": "cross-site",
-      "resourceType": "Fetch",
-      "isRedirect": false,
-      "pathname": "/http-xhr/fetch-post-nocustom-headers.json",
-      "referer": "https://MainDomain/",
-      "rawHeaders": [
-        [
-          "Host",
-          "da.stagirite3.com:3021"
-        ],
-        [
-          "Connection",
-          "keep-alive"
-        ],
-        [
-          "Content-Length",
-          "83"
-        ],
-        [
-          "sec-ch-ua-platform",
-          "\"macOS\""
-        ],
-        [
-          "User-Agent",
-          "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36"
-        ],
-        [
-          "sec-ch-ua",
-          "\"Chromium\";v=\"158\", \"Not.A/Brand\";v=\"24\", \"Google Chrome\";v=\"158\""
-        ],
-        [
-          "Content-Type",
-          "text/plain;charset=UTF-8"
-        ],
-        [
-          "sec-ch-ua-mobile",
-          "?0"
-        ],
-        [
-          "Accept",
-          "*/*"
-        ],
-        [
-          "Origin",
-          "https://da.stagirite2.com:3021"
-        ],
-        [
-          "Sec-Fetch-Site",
-          "cross-site"
-        ],
-        [
-          "Sec-Fetch-Mode",
-          "cors"
-        ],
-        [
-          "Sec-Fetch-Dest",
-          "empty"
-        ],
-        [
-          "Referer",
-          "https://da.stagirite2.com:3021/"
-        ],
-        [
-          "Accept-Encoding",
-          "gzip, deflate, br, zstd"
-        ],
-        [
-          "Accept-Language",
-          "en-US,en;q=0.9"
-        ]
-      ]
-    },
-    {
-      "method": "POST",
-      "protocol": "https",
-      "domainType": "CrossDomain",
-      "originType": "cross-site",
-      "resourceType": "XHR",
-      "isRedirect": false,
-      "pathname": "/http-xhr/post-nocustom-headers.json",
-      "referer": "https://MainDomain/",
-      "rawHeaders": [
-        [
-          "Host",
-          "da.stagirite3.com:3021"
-        ],
-        [
-          "Connection",
-          "keep-alive"
-        ],
-        [
-          "Content-Length",
-          "84"
-        ],
-        [
-          "sec-ch-ua-platform",
-          "\"macOS\""
-        ],
-        [
-          "User-Agent",
-          "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36"
-        ],
-        [
-          "Accept",
-          "application/json, text/plain, */*"
-        ],
-        [
-          "sec-ch-ua",
-          "\"Chromium\";v=\"158\", \"Not.A/Brand\";v=\"24\", \"Google Chrome\";v=\"158\""
-        ],
-        [
-          "Content-Type",
-          "application/x-www-form-urlencoded"
-        ],
-        [
-          "sec-ch-ua-mobile",
-          "?0"
-        ],
-        [
-          "Origin",
-          "https://da.stagirite2.com:3021"
-        ],
-        [
-          "Sec-Fetch-Site",
-          "cross-site"
-        ],
-        [
-          "Sec-Fetch-Mode",
-          "cors"
-        ],
-        [
-          "Sec-Fetch-Dest",
-          "empty"
-        ],
-        [
-          "Referer",
-          "https://da.stagirite2.com:3021/"
-        ],
-        [
-          "Accept-Encoding",
-          "gzip, deflate, br, zstd"
-        ],
-        [
-          "Accept-Language",
-          "en-US,en;q=0.9"
-        ]
-      ]
-    },
-    {
-      "method": "OPTIONS",
-      "protocol": "https",
-      "domainType": "CrossDomain",
-      "originType": "cross-site",
-      "resourceType": "Preflight",
-      "isRedirect": false,
-      "pathname": "/http-xhr/fetch-custom-headers.json",
-      "referer": "https://MainDomain/",
-      "rawHeaders": [
-        [
-          "Host",
-          "da.stagirite3.com:3021"
-        ],
-        [
-          "Connection",
-          "keep-alive"
-        ],
-        [
-          "Accept",
-          "*/*"
-        ],
-        [
-          "Access-Control-Request-Method",
-          "GET"
-        ],
-        [
-          "Access-Control-Request-Headers",
-          "o9z64impq,x-header-sessionid,x-lower-sessionid"
-        ],
-        [
-          "Origin",
-          "https://da.stagirite2.com:3021"
-        ],
-        [
-          "User-Agent",
-          "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36"
-        ],
-        [
-          "Sec-Fetch-Mode",
-          "cors"
-        ],
-        [
-          "Sec-Fetch-Site",
-          "cross-site"
-        ],
-        [
-          "Sec-Fetch-Dest",
-          "empty"
-        ],
-        [
-          "Referer",
-          "https://da.stagirite2.com:3021/"
-        ],
-        [
-          "Accept-Encoding",
-          "gzip, deflate, br, zstd"
-        ],
-        [
-          "Accept-Language",
-          "en-US,en;q=0.9"
-        ]
-      ]
-    },
-    {
-      "method": "GET",
-      "protocol": "https",
-      "domainType": "CrossDomain",
-      "originType": "cross-site",
-      "resourceType": "Fetch",
-      "isRedirect": false,
-      "pathname": "/http-xhr/fetch-custom-headers.json",
-      "referer": "https://MainDomain/",
-      "rawHeaders": [
-        [
-          "Host",
-          "da.stagirite3.com:3021"
-        ],
-        [
-          "Connection",
-          "keep-alive"
-        ],
-        [
-          "sec-ch-ua-platform",
-          "\"macOS\""
-        ],
-        [
-          "x-lower-sessionid",
-          "cql2mg6u5d9"
-        ],
-        [
-          "User-Agent",
-          "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36"
-        ],
-        [
-          "X-HeaDer-sessionId",
-          "zjk3h3gh13"
-        ],
-        [
-          "sec-ch-ua",
-          "\"Chromium\";v=\"158\", \"Not.A/Brand\";v=\"24\", \"Google Chrome\";v=\"158\""
-        ],
-        [
-          "o9z64impq",
-          "1"
-        ],
-        [
-          "sec-ch-ua-mobile",
-          "?0"
-        ],
-        [
-          "Accept",
-          "*/*"
-        ],
-        [
-          "Origin",
-          "https://da.stagirite2.com:3021"
-        ],
-        [
-          "Sec-Fetch-Site",
-          "cross-site"
-        ],
-        [
-          "Sec-Fetch-Mode",
-          "cors"
-        ],
-        [
-          "Sec-Fetch-Dest",
-          "empty"
-        ],
-        [
-          "Referer",
-          "https://da.stagirite2.com:3021/"
-        ],
-        [
-          "Accept-Encoding",
-          "gzip, deflate, br, zstd"
-        ],
-        [
-          "Accept-Language",
-          "en-US,en;q=0.9"
-        ]
-      ]
-    },
-    {
-      "method": "OPTIONS",
-      "protocol": "https",
-      "domainType": "CrossDomain",
-      "originType": "cross-site",
-      "resourceType": "Preflight",
-      "isRedirect": false,
-      "pathname": "/http-xhr/axios-custom-headers.json",
-      "referer": "https://MainDomain/",
-      "rawHeaders": [
-        [
-          "Host",
-          "da.stagirite3.com:3021"
-        ],
-        [
-          "Connection",
-          "keep-alive"
-        ],
-        [
-          "Accept",
-          "*/*"
-        ],
-        [
-          "Access-Control-Request-Method",
-          "GET"
-        ],
-        [
-          "Access-Control-Request-Headers",
-          "d3wvq2x0q7,x-header-sessionid,x-lower-sessionid"
-        ],
-        [
-          "Origin",
-          "https://da.stagirite2.com:3021"
-        ],
-        [
-          "User-Agent",
-          "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36"
-        ],
-        [
-          "Sec-Fetch-Mode",
-          "cors"
-        ],
-        [
-          "Sec-Fetch-Site",
-          "cross-site"
-        ],
-        [
-          "Sec-Fetch-Dest",
-          "empty"
-        ],
-        [
-          "Referer",
-          "https://da.stagirite2.com:3021/"
-        ],
-        [
-          "Accept-Encoding",
-          "gzip, deflate, br, zstd"
-        ],
-        [
-          "Accept-Language",
-          "en-US,en;q=0.9"
-        ]
-      ]
-    },
-    {
-      "method": "GET",
-      "protocol": "https",
-      "domainType": "CrossDomain",
-      "originType": "cross-site",
-      "resourceType": "XHR",
-      "isRedirect": false,
-      "pathname": "/http-xhr/axios-custom-headers.json",
-      "referer": "https://MainDomain/",
-      "rawHeaders": [
-        [
-          "Host",
-          "da.stagirite3.com:3021"
-        ],
-        [
-          "Connection",
-          "keep-alive"
-        ],
-        [
-          "sec-ch-ua-platform",
-          "\"macOS\""
-        ],
-        [
-          "d3wvq2x0q7",
-          "1"
-        ],
-        [
-          "X-HeaDer-sessionId",
-          "ylbyxvcycej"
-        ],
-        [
-          "sec-ch-ua",
-          "\"Chromium\";v=\"158\", \"Not.A/Brand\";v=\"24\", \"Google Chrome\";v=\"158\""
-        ],
-        [
-          "sec-ch-ua-mobile",
-          "?0"
-        ],
-        [
-          "x-lower-sessionid",
-          "8cip5k04nf3"
-        ],
-        [
-          "User-Agent",
-          "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36"
-        ],
-        [
-          "Accept",
-          "application/json, text/plain, */*"
-        ],
-        [
-          "Origin",
-          "https://da.stagirite2.com:3021"
-        ],
-        [
-          "Sec-Fetch-Site",
-          "cross-site"
-        ],
-        [
-          "Sec-Fetch-Mode",
-          "cors"
-        ],
-        [
-          "Sec-Fetch-Dest",
-          "empty"
-        ],
-        [
-          "Referer",
-          "https://da.stagirite2.com:3021/"
-        ],
-        [
-          "Accept-Encoding",
-          "gzip, deflate, br, zstd"
-        ],
-        [
-          "Accept-Language",
-          "en-US,en;q=0.9"
-        ]
-      ]
-    },
-    {
-      "method": "OPTIONS",
-      "protocol": "https",
-      "domainType": "CrossDomain",
-      "originType": "cross-site",
-      "resourceType": "Preflight",
-      "isRedirect": false,
-      "pathname": "/http-xhr/fetch-post-custom-headers.json",
-      "referer": "https://MainDomain/",
-      "rawHeaders": [
-        [
-          "Host",
-          "da.stagirite3.com:3021"
-        ],
-        [
-          "Connection",
-          "keep-alive"
-        ],
-        [
-          "Accept",
-          "*/*"
-        ],
-        [
-          "Access-Control-Request-Method",
-          "POST"
-        ],
-        [
-          "Access-Control-Request-Headers",
-          "6ibrqk8os1m,x-header-sessionid,x-lower-sessionid"
-        ],
-        [
-          "Origin",
-          "https://da.stagirite2.com:3021"
-        ],
-        [
-          "User-Agent",
-          "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36"
-        ],
-        [
-          "Sec-Fetch-Mode",
-          "cors"
-        ],
-        [
-          "Sec-Fetch-Site",
-          "cross-site"
-        ],
-        [
-          "Sec-Fetch-Dest",
-          "empty"
-        ],
-        [
-          "Referer",
-          "https://da.stagirite2.com:3021/"
-        ],
-        [
-          "Accept-Encoding",
-          "gzip, deflate, br, zstd"
-        ],
-        [
-          "Accept-Language",
-          "en-US,en;q=0.9"
-        ]
-      ]
-    },
-    {
-      "method": "POST",
-      "protocol": "https",
-      "domainType": "CrossDomain",
-      "originType": "cross-site",
-      "resourceType": "Fetch",
-      "isRedirect": false,
-      "pathname": "/http-xhr/fetch-post-custom-headers.json",
-      "referer": "https://MainDomain/",
-      "rawHeaders": [
-        [
-          "Host",
-          "da.stagirite3.com:3021"
         ],
         [
           "Connection",
@@ -3884,8 +2576,156 @@
           "\"macOS\""
         ],
         [
+          "User-Agent",
+          "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36"
+        ],
+        [
+          "Accept",
+          "application/json, text/plain, */*"
+        ],
+        [
+          "sec-ch-ua",
+          "\"Chromium\";v=\"158\", \"Not.A/Brand\";v=\"24\", \"Google Chrome\";v=\"158\""
+        ],
+        [
+          "Content-Type",
+          "application/x-www-form-urlencoded"
+        ],
+        [
+          "sec-ch-ua-mobile",
+          "?0"
+        ],
+        [
+          "Origin",
+          "https://da.stagirite2.com:3021"
+        ],
+        [
+          "Sec-Fetch-Site",
+          "same-site"
+        ],
+        [
+          "Sec-Fetch-Mode",
+          "cors"
+        ],
+        [
+          "Sec-Fetch-Dest",
+          "empty"
+        ],
+        [
+          "Referer",
+          "https://da.stagirite2.com:3021/"
+        ],
+        [
+          "Accept-Encoding",
+          "gzip, deflate, br, zstd"
+        ],
+        [
+          "Accept-Language",
+          "en-US,en;q=0.9"
+        ]
+      ]
+    },
+    {
+      "method": "OPTIONS",
+      "protocol": "https",
+      "domainType": "SubDomain",
+      "originType": "same-site",
+      "resourceType": "Preflight",
+      "isRedirect": false,
+      "pathname": "/http-xhr/fetch-custom-headers.json",
+      "referer": "https://MainDomain/",
+      "rawHeaders": [
+        [
+          "Host",
+          "sub.da.stagirite2.com:3021"
+        ],
+        [
+          "Connection",
+          "keep-alive"
+        ],
+        [
+          "Accept",
+          "*/*"
+        ],
+        [
+          "Access-Control-Request-Method",
+          "GET"
+        ],
+        [
+          "Access-Control-Request-Headers",
+          "iv6mp1sxrk,x-header-sessionid,x-lower-sessionid"
+        ],
+        [
+          "Origin",
+          "https://da.stagirite2.com:3021"
+        ],
+        [
+          "User-Agent",
+          "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36"
+        ],
+        [
+          "Sec-Fetch-Mode",
+          "cors"
+        ],
+        [
+          "Sec-Fetch-Site",
+          "same-site"
+        ],
+        [
+          "Sec-Fetch-Dest",
+          "empty"
+        ],
+        [
+          "Referer",
+          "https://da.stagirite2.com:3021/"
+        ],
+        [
+          "Accept-Encoding",
+          "gzip, deflate, br, zstd"
+        ],
+        [
+          "Accept-Language",
+          "en-US,en;q=0.9"
+        ]
+      ]
+    },
+    {
+      "method": "GET",
+      "protocol": "https",
+      "domainType": "SubDomain",
+      "originType": "same-site",
+      "resourceType": "Fetch",
+      "isRedirect": false,
+      "pathname": "/http-xhr/fetch-custom-headers.json",
+      "referer": "https://MainDomain/",
+      "rawHeaders": [
+        [
+          "Host",
+          "sub.da.stagirite2.com:3021"
+        ],
+        [
+          "Connection",
+          "keep-alive"
+        ],
+        [
+          "sec-ch-ua-platform",
+          "\"macOS\""
+        ],
+        [
+          "iv6mp1sxrk",
+          "1"
+        ],
+        [
+          "x-lower-sessionid",
+          "uuf3hq9reuf"
+        ],
+        [
+          "User-Agent",
+          "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36"
+        ],
+        [
           "X-HeaDer-sessionId",
-          "ydu1hqeao6"
+          "sxxun876ya"
         ],
         [
           "sec-ch-ua",
@@ -3896,12 +2736,1172 @@
           "?0"
         ],
         [
-          "6ibrqk8os1m",
+          "Accept",
+          "*/*"
+        ],
+        [
+          "Origin",
+          "https://da.stagirite2.com:3021"
+        ],
+        [
+          "Sec-Fetch-Site",
+          "same-site"
+        ],
+        [
+          "Sec-Fetch-Mode",
+          "cors"
+        ],
+        [
+          "Sec-Fetch-Dest",
+          "empty"
+        ],
+        [
+          "Referer",
+          "https://da.stagirite2.com:3021/"
+        ],
+        [
+          "Accept-Encoding",
+          "gzip, deflate, br, zstd"
+        ],
+        [
+          "Accept-Language",
+          "en-US,en;q=0.9"
+        ]
+      ]
+    },
+    {
+      "method": "OPTIONS",
+      "protocol": "https",
+      "domainType": "SubDomain",
+      "originType": "same-site",
+      "resourceType": "Preflight",
+      "isRedirect": false,
+      "pathname": "/http-xhr/axios-custom-headers.json",
+      "referer": "https://MainDomain/",
+      "rawHeaders": [
+        [
+          "Host",
+          "sub.da.stagirite2.com:3021"
+        ],
+        [
+          "Connection",
+          "keep-alive"
+        ],
+        [
+          "Accept",
+          "*/*"
+        ],
+        [
+          "Access-Control-Request-Method",
+          "GET"
+        ],
+        [
+          "Access-Control-Request-Headers",
+          "munofj8djh,x-header-sessionid,x-lower-sessionid"
+        ],
+        [
+          "Origin",
+          "https://da.stagirite2.com:3021"
+        ],
+        [
+          "User-Agent",
+          "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36"
+        ],
+        [
+          "Sec-Fetch-Mode",
+          "cors"
+        ],
+        [
+          "Sec-Fetch-Site",
+          "same-site"
+        ],
+        [
+          "Sec-Fetch-Dest",
+          "empty"
+        ],
+        [
+          "Referer",
+          "https://da.stagirite2.com:3021/"
+        ],
+        [
+          "Accept-Encoding",
+          "gzip, deflate, br, zstd"
+        ],
+        [
+          "Accept-Language",
+          "en-US,en;q=0.9"
+        ]
+      ]
+    },
+    {
+      "method": "GET",
+      "protocol": "https",
+      "domainType": "SubDomain",
+      "originType": "same-site",
+      "resourceType": "XHR",
+      "isRedirect": false,
+      "pathname": "/http-xhr/axios-custom-headers.json",
+      "referer": "https://MainDomain/",
+      "rawHeaders": [
+        [
+          "Host",
+          "sub.da.stagirite2.com:3021"
+        ],
+        [
+          "Connection",
+          "keep-alive"
+        ],
+        [
+          "sec-ch-ua-platform",
+          "\"macOS\""
+        ],
+        [
+          "X-HeaDer-sessionId",
+          "r6wvfdjbawm"
+        ],
+        [
+          "sec-ch-ua",
+          "\"Chromium\";v=\"158\", \"Not.A/Brand\";v=\"24\", \"Google Chrome\";v=\"158\""
+        ],
+        [
+          "sec-ch-ua-mobile",
+          "?0"
+        ],
+        [
+          "munofj8djh",
           "1"
         ],
         [
           "x-lower-sessionid",
-          "s9oluos97qh"
+          "rw3zmz3xs3h"
+        ],
+        [
+          "User-Agent",
+          "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36"
+        ],
+        [
+          "Accept",
+          "application/json, text/plain, */*"
+        ],
+        [
+          "Origin",
+          "https://da.stagirite2.com:3021"
+        ],
+        [
+          "Sec-Fetch-Site",
+          "same-site"
+        ],
+        [
+          "Sec-Fetch-Mode",
+          "cors"
+        ],
+        [
+          "Sec-Fetch-Dest",
+          "empty"
+        ],
+        [
+          "Referer",
+          "https://da.stagirite2.com:3021/"
+        ],
+        [
+          "Accept-Encoding",
+          "gzip, deflate, br, zstd"
+        ],
+        [
+          "Accept-Language",
+          "en-US,en;q=0.9"
+        ]
+      ]
+    },
+    {
+      "method": "OPTIONS",
+      "protocol": "https",
+      "domainType": "SubDomain",
+      "originType": "same-site",
+      "resourceType": "Preflight",
+      "isRedirect": false,
+      "pathname": "/http-xhr/fetch-post-custom-headers.json",
+      "referer": "https://MainDomain/",
+      "rawHeaders": [
+        [
+          "Host",
+          "sub.da.stagirite2.com:3021"
+        ],
+        [
+          "Connection",
+          "keep-alive"
+        ],
+        [
+          "Accept",
+          "*/*"
+        ],
+        [
+          "Access-Control-Request-Method",
+          "POST"
+        ],
+        [
+          "Access-Control-Request-Headers",
+          "5a807cuz8oh,x-header-sessionid,x-lower-sessionid"
+        ],
+        [
+          "Origin",
+          "https://da.stagirite2.com:3021"
+        ],
+        [
+          "User-Agent",
+          "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36"
+        ],
+        [
+          "Sec-Fetch-Mode",
+          "cors"
+        ],
+        [
+          "Sec-Fetch-Site",
+          "same-site"
+        ],
+        [
+          "Sec-Fetch-Dest",
+          "empty"
+        ],
+        [
+          "Referer",
+          "https://da.stagirite2.com:3021/"
+        ],
+        [
+          "Accept-Encoding",
+          "gzip, deflate, br, zstd"
+        ],
+        [
+          "Accept-Language",
+          "en-US,en;q=0.9"
+        ]
+      ]
+    },
+    {
+      "method": "POST",
+      "protocol": "https",
+      "domainType": "SubDomain",
+      "originType": "same-site",
+      "resourceType": "Fetch",
+      "isRedirect": false,
+      "pathname": "/http-xhr/fetch-post-custom-headers.json",
+      "referer": "https://MainDomain/",
+      "rawHeaders": [
+        [
+          "Host",
+          "sub.da.stagirite2.com:3021"
+        ],
+        [
+          "Connection",
+          "keep-alive"
+        ],
+        [
+          "Content-Length",
+          "82"
+        ],
+        [
+          "sec-ch-ua-platform",
+          "\"macOS\""
+        ],
+        [
+          "X-HeaDer-sessionId",
+          "8w0d8ms7pzh"
+        ],
+        [
+          "sec-ch-ua",
+          "\"Chromium\";v=\"158\", \"Not.A/Brand\";v=\"24\", \"Google Chrome\";v=\"158\""
+        ],
+        [
+          "sec-ch-ua-mobile",
+          "?0"
+        ],
+        [
+          "x-lower-sessionid",
+          "uvhzkcv21m"
+        ],
+        [
+          "5a807cuz8oh",
+          "1"
+        ],
+        [
+          "User-Agent",
+          "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36"
+        ],
+        [
+          "Content-Type",
+          "text/plain;charset=UTF-8"
+        ],
+        [
+          "Accept",
+          "*/*"
+        ],
+        [
+          "Origin",
+          "https://da.stagirite2.com:3021"
+        ],
+        [
+          "Sec-Fetch-Site",
+          "same-site"
+        ],
+        [
+          "Sec-Fetch-Mode",
+          "cors"
+        ],
+        [
+          "Sec-Fetch-Dest",
+          "empty"
+        ],
+        [
+          "Referer",
+          "https://da.stagirite2.com:3021/"
+        ],
+        [
+          "Accept-Encoding",
+          "gzip, deflate, br, zstd"
+        ],
+        [
+          "Accept-Language",
+          "en-US,en;q=0.9"
+        ]
+      ]
+    },
+    {
+      "method": "OPTIONS",
+      "protocol": "https",
+      "domainType": "SubDomain",
+      "originType": "same-site",
+      "resourceType": "Preflight",
+      "isRedirect": false,
+      "pathname": "/http-xhr/post-custom-headers.json",
+      "referer": "https://MainDomain/",
+      "rawHeaders": [
+        [
+          "Host",
+          "sub.da.stagirite2.com:3021"
+        ],
+        [
+          "Connection",
+          "keep-alive"
+        ],
+        [
+          "Accept",
+          "*/*"
+        ],
+        [
+          "Access-Control-Request-Method",
+          "POST"
+        ],
+        [
+          "Access-Control-Request-Headers",
+          "74norkd65i4,x-header-sessionid,x-lower-sessionid"
+        ],
+        [
+          "Origin",
+          "https://da.stagirite2.com:3021"
+        ],
+        [
+          "User-Agent",
+          "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36"
+        ],
+        [
+          "Sec-Fetch-Mode",
+          "cors"
+        ],
+        [
+          "Sec-Fetch-Site",
+          "same-site"
+        ],
+        [
+          "Sec-Fetch-Dest",
+          "empty"
+        ],
+        [
+          "Referer",
+          "https://da.stagirite2.com:3021/"
+        ],
+        [
+          "Accept-Encoding",
+          "gzip, deflate, br, zstd"
+        ],
+        [
+          "Accept-Language",
+          "en-US,en;q=0.9"
+        ]
+      ]
+    },
+    {
+      "method": "POST",
+      "protocol": "https",
+      "domainType": "SubDomain",
+      "originType": "same-site",
+      "resourceType": "XHR",
+      "isRedirect": false,
+      "pathname": "/http-xhr/post-custom-headers.json",
+      "referer": "https://MainDomain/",
+      "rawHeaders": [
+        [
+          "Host",
+          "sub.da.stagirite2.com:3021"
+        ],
+        [
+          "Connection",
+          "keep-alive"
+        ],
+        [
+          "Content-Length",
+          "83"
+        ],
+        [
+          "sec-ch-ua-platform",
+          "\"macOS\""
+        ],
+        [
+          "X-HeaDer-sessionId",
+          "2uctr3puig2"
+        ],
+        [
+          "sec-ch-ua",
+          "\"Chromium\";v=\"158\", \"Not.A/Brand\";v=\"24\", \"Google Chrome\";v=\"158\""
+        ],
+        [
+          "sec-ch-ua-mobile",
+          "?0"
+        ],
+        [
+          "74norkd65i4",
+          "1"
+        ],
+        [
+          "x-lower-sessionid",
+          "5j1s33kt4mn"
+        ],
+        [
+          "User-Agent",
+          "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36"
+        ],
+        [
+          "Accept",
+          "application/json, text/plain, */*"
+        ],
+        [
+          "Content-Type",
+          "application/x-www-form-urlencoded"
+        ],
+        [
+          "Origin",
+          "https://da.stagirite2.com:3021"
+        ],
+        [
+          "Sec-Fetch-Site",
+          "same-site"
+        ],
+        [
+          "Sec-Fetch-Mode",
+          "cors"
+        ],
+        [
+          "Sec-Fetch-Dest",
+          "empty"
+        ],
+        [
+          "Referer",
+          "https://da.stagirite2.com:3021/"
+        ],
+        [
+          "Accept-Encoding",
+          "gzip, deflate, br, zstd"
+        ],
+        [
+          "Accept-Language",
+          "en-US,en;q=0.9"
+        ]
+      ]
+    },
+    {
+      "method": "GET",
+      "protocol": "https",
+      "domainType": "CrossDomain",
+      "originType": "cross-site",
+      "resourceType": "XHR",
+      "isRedirect": false,
+      "pathname": "/http-xhr/axios-nocustom-headers.json",
+      "referer": "https://MainDomain/",
+      "rawHeaders": [
+        [
+          "Host",
+          "da.stagirite3.com:3021"
+        ],
+        [
+          "Connection",
+          "keep-alive"
+        ],
+        [
+          "sec-ch-ua-platform",
+          "\"macOS\""
+        ],
+        [
+          "User-Agent",
+          "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36"
+        ],
+        [
+          "Accept",
+          "application/json, text/plain, */*"
+        ],
+        [
+          "sec-ch-ua",
+          "\"Chromium\";v=\"158\", \"Not.A/Brand\";v=\"24\", \"Google Chrome\";v=\"158\""
+        ],
+        [
+          "sec-ch-ua-mobile",
+          "?0"
+        ],
+        [
+          "Origin",
+          "https://da.stagirite2.com:3021"
+        ],
+        [
+          "Sec-Fetch-Site",
+          "cross-site"
+        ],
+        [
+          "Sec-Fetch-Mode",
+          "cors"
+        ],
+        [
+          "Sec-Fetch-Dest",
+          "empty"
+        ],
+        [
+          "Referer",
+          "https://da.stagirite2.com:3021/"
+        ],
+        [
+          "Accept-Encoding",
+          "gzip, deflate, br, zstd"
+        ],
+        [
+          "Accept-Language",
+          "en-US,en;q=0.9"
+        ]
+      ]
+    },
+    {
+      "method": "GET",
+      "protocol": "https",
+      "domainType": "CrossDomain",
+      "originType": "cross-site",
+      "resourceType": "Fetch",
+      "isRedirect": false,
+      "pathname": "/http-xhr/fetch-nocustom-headers.json",
+      "referer": "https://MainDomain/",
+      "rawHeaders": [
+        [
+          "Host",
+          "da.stagirite3.com:3021"
+        ],
+        [
+          "Connection",
+          "keep-alive"
+        ],
+        [
+          "sec-ch-ua-platform",
+          "\"macOS\""
+        ],
+        [
+          "User-Agent",
+          "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36"
+        ],
+        [
+          "sec-ch-ua",
+          "\"Chromium\";v=\"158\", \"Not.A/Brand\";v=\"24\", \"Google Chrome\";v=\"158\""
+        ],
+        [
+          "sec-ch-ua-mobile",
+          "?0"
+        ],
+        [
+          "Accept",
+          "*/*"
+        ],
+        [
+          "Origin",
+          "https://da.stagirite2.com:3021"
+        ],
+        [
+          "Sec-Fetch-Site",
+          "cross-site"
+        ],
+        [
+          "Sec-Fetch-Mode",
+          "cors"
+        ],
+        [
+          "Sec-Fetch-Dest",
+          "empty"
+        ],
+        [
+          "Referer",
+          "https://da.stagirite2.com:3021/"
+        ],
+        [
+          "Accept-Encoding",
+          "gzip, deflate, br, zstd"
+        ],
+        [
+          "Accept-Language",
+          "en-US,en;q=0.9"
+        ]
+      ]
+    },
+    {
+      "method": "POST",
+      "protocol": "https",
+      "domainType": "CrossDomain",
+      "originType": "cross-site",
+      "resourceType": "Fetch",
+      "isRedirect": false,
+      "pathname": "/http-xhr/fetch-post-nocustom-headers.json",
+      "referer": "https://MainDomain/",
+      "rawHeaders": [
+        [
+          "Host",
+          "da.stagirite3.com:3021"
+        ],
+        [
+          "Connection",
+          "keep-alive"
+        ],
+        [
+          "Content-Length",
+          "84"
+        ],
+        [
+          "sec-ch-ua-platform",
+          "\"macOS\""
+        ],
+        [
+          "User-Agent",
+          "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36"
+        ],
+        [
+          "sec-ch-ua",
+          "\"Chromium\";v=\"158\", \"Not.A/Brand\";v=\"24\", \"Google Chrome\";v=\"158\""
+        ],
+        [
+          "Content-Type",
+          "text/plain;charset=UTF-8"
+        ],
+        [
+          "sec-ch-ua-mobile",
+          "?0"
+        ],
+        [
+          "Accept",
+          "*/*"
+        ],
+        [
+          "Origin",
+          "https://da.stagirite2.com:3021"
+        ],
+        [
+          "Sec-Fetch-Site",
+          "cross-site"
+        ],
+        [
+          "Sec-Fetch-Mode",
+          "cors"
+        ],
+        [
+          "Sec-Fetch-Dest",
+          "empty"
+        ],
+        [
+          "Referer",
+          "https://da.stagirite2.com:3021/"
+        ],
+        [
+          "Accept-Encoding",
+          "gzip, deflate, br, zstd"
+        ],
+        [
+          "Accept-Language",
+          "en-US,en;q=0.9"
+        ]
+      ]
+    },
+    {
+      "method": "POST",
+      "protocol": "https",
+      "domainType": "CrossDomain",
+      "originType": "cross-site",
+      "resourceType": "XHR",
+      "isRedirect": false,
+      "pathname": "/http-xhr/post-nocustom-headers.json",
+      "referer": "https://MainDomain/",
+      "rawHeaders": [
+        [
+          "Host",
+          "da.stagirite3.com:3021"
+        ],
+        [
+          "Connection",
+          "keep-alive"
+        ],
+        [
+          "Content-Length",
+          "83"
+        ],
+        [
+          "sec-ch-ua-platform",
+          "\"macOS\""
+        ],
+        [
+          "User-Agent",
+          "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36"
+        ],
+        [
+          "Accept",
+          "application/json, text/plain, */*"
+        ],
+        [
+          "sec-ch-ua",
+          "\"Chromium\";v=\"158\", \"Not.A/Brand\";v=\"24\", \"Google Chrome\";v=\"158\""
+        ],
+        [
+          "Content-Type",
+          "application/x-www-form-urlencoded"
+        ],
+        [
+          "sec-ch-ua-mobile",
+          "?0"
+        ],
+        [
+          "Origin",
+          "https://da.stagirite2.com:3021"
+        ],
+        [
+          "Sec-Fetch-Site",
+          "cross-site"
+        ],
+        [
+          "Sec-Fetch-Mode",
+          "cors"
+        ],
+        [
+          "Sec-Fetch-Dest",
+          "empty"
+        ],
+        [
+          "Referer",
+          "https://da.stagirite2.com:3021/"
+        ],
+        [
+          "Accept-Encoding",
+          "gzip, deflate, br, zstd"
+        ],
+        [
+          "Accept-Language",
+          "en-US,en;q=0.9"
+        ]
+      ]
+    },
+    {
+      "method": "OPTIONS",
+      "protocol": "https",
+      "domainType": "CrossDomain",
+      "originType": "cross-site",
+      "resourceType": "Preflight",
+      "isRedirect": false,
+      "pathname": "/http-xhr/fetch-custom-headers.json",
+      "referer": "https://MainDomain/",
+      "rawHeaders": [
+        [
+          "Host",
+          "da.stagirite3.com:3021"
+        ],
+        [
+          "Connection",
+          "keep-alive"
+        ],
+        [
+          "Accept",
+          "*/*"
+        ],
+        [
+          "Access-Control-Request-Method",
+          "GET"
+        ],
+        [
+          "Access-Control-Request-Headers",
+          "x-header-sessionid,x-lower-sessionid,y2n6vpui6b"
+        ],
+        [
+          "Origin",
+          "https://da.stagirite2.com:3021"
+        ],
+        [
+          "User-Agent",
+          "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36"
+        ],
+        [
+          "Sec-Fetch-Mode",
+          "cors"
+        ],
+        [
+          "Sec-Fetch-Site",
+          "cross-site"
+        ],
+        [
+          "Sec-Fetch-Dest",
+          "empty"
+        ],
+        [
+          "Referer",
+          "https://da.stagirite2.com:3021/"
+        ],
+        [
+          "Accept-Encoding",
+          "gzip, deflate, br, zstd"
+        ],
+        [
+          "Accept-Language",
+          "en-US,en;q=0.9"
+        ]
+      ]
+    },
+    {
+      "method": "GET",
+      "protocol": "https",
+      "domainType": "CrossDomain",
+      "originType": "cross-site",
+      "resourceType": "Fetch",
+      "isRedirect": false,
+      "pathname": "/http-xhr/fetch-custom-headers.json",
+      "referer": "https://MainDomain/",
+      "rawHeaders": [
+        [
+          "Host",
+          "da.stagirite3.com:3021"
+        ],
+        [
+          "Connection",
+          "keep-alive"
+        ],
+        [
+          "sec-ch-ua-platform",
+          "\"macOS\""
+        ],
+        [
+          "x-lower-sessionid",
+          "jtfz026ybof"
+        ],
+        [
+          "User-Agent",
+          "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36"
+        ],
+        [
+          "X-HeaDer-sessionId",
+          "7aw8j4q4c13"
+        ],
+        [
+          "y2n6vpui6b",
+          "1"
+        ],
+        [
+          "sec-ch-ua",
+          "\"Chromium\";v=\"158\", \"Not.A/Brand\";v=\"24\", \"Google Chrome\";v=\"158\""
+        ],
+        [
+          "sec-ch-ua-mobile",
+          "?0"
+        ],
+        [
+          "Accept",
+          "*/*"
+        ],
+        [
+          "Origin",
+          "https://da.stagirite2.com:3021"
+        ],
+        [
+          "Sec-Fetch-Site",
+          "cross-site"
+        ],
+        [
+          "Sec-Fetch-Mode",
+          "cors"
+        ],
+        [
+          "Sec-Fetch-Dest",
+          "empty"
+        ],
+        [
+          "Referer",
+          "https://da.stagirite2.com:3021/"
+        ],
+        [
+          "Accept-Encoding",
+          "gzip, deflate, br, zstd"
+        ],
+        [
+          "Accept-Language",
+          "en-US,en;q=0.9"
+        ]
+      ]
+    },
+    {
+      "method": "OPTIONS",
+      "protocol": "https",
+      "domainType": "CrossDomain",
+      "originType": "cross-site",
+      "resourceType": "Preflight",
+      "isRedirect": false,
+      "pathname": "/http-xhr/axios-custom-headers.json",
+      "referer": "https://MainDomain/",
+      "rawHeaders": [
+        [
+          "Host",
+          "da.stagirite3.com:3021"
+        ],
+        [
+          "Connection",
+          "keep-alive"
+        ],
+        [
+          "Accept",
+          "*/*"
+        ],
+        [
+          "Access-Control-Request-Method",
+          "GET"
+        ],
+        [
+          "Access-Control-Request-Headers",
+          "1xdob6akph5h,x-header-sessionid,x-lower-sessionid"
+        ],
+        [
+          "Origin",
+          "https://da.stagirite2.com:3021"
+        ],
+        [
+          "User-Agent",
+          "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36"
+        ],
+        [
+          "Sec-Fetch-Mode",
+          "cors"
+        ],
+        [
+          "Sec-Fetch-Site",
+          "cross-site"
+        ],
+        [
+          "Sec-Fetch-Dest",
+          "empty"
+        ],
+        [
+          "Referer",
+          "https://da.stagirite2.com:3021/"
+        ],
+        [
+          "Accept-Encoding",
+          "gzip, deflate, br, zstd"
+        ],
+        [
+          "Accept-Language",
+          "en-US,en;q=0.9"
+        ]
+      ]
+    },
+    {
+      "method": "GET",
+      "protocol": "https",
+      "domainType": "CrossDomain",
+      "originType": "cross-site",
+      "resourceType": "XHR",
+      "isRedirect": false,
+      "pathname": "/http-xhr/axios-custom-headers.json",
+      "referer": "https://MainDomain/",
+      "rawHeaders": [
+        [
+          "Host",
+          "da.stagirite3.com:3021"
+        ],
+        [
+          "Connection",
+          "keep-alive"
+        ],
+        [
+          "sec-ch-ua-platform",
+          "\"macOS\""
+        ],
+        [
+          "1xdob6akph5h",
+          "1"
+        ],
+        [
+          "X-HeaDer-sessionId",
+          "5nswz0s552u"
+        ],
+        [
+          "sec-ch-ua",
+          "\"Chromium\";v=\"158\", \"Not.A/Brand\";v=\"24\", \"Google Chrome\";v=\"158\""
+        ],
+        [
+          "sec-ch-ua-mobile",
+          "?0"
+        ],
+        [
+          "x-lower-sessionid",
+          "deeffy7vfke"
+        ],
+        [
+          "User-Agent",
+          "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36"
+        ],
+        [
+          "Accept",
+          "application/json, text/plain, */*"
+        ],
+        [
+          "Origin",
+          "https://da.stagirite2.com:3021"
+        ],
+        [
+          "Sec-Fetch-Site",
+          "cross-site"
+        ],
+        [
+          "Sec-Fetch-Mode",
+          "cors"
+        ],
+        [
+          "Sec-Fetch-Dest",
+          "empty"
+        ],
+        [
+          "Referer",
+          "https://da.stagirite2.com:3021/"
+        ],
+        [
+          "Accept-Encoding",
+          "gzip, deflate, br, zstd"
+        ],
+        [
+          "Accept-Language",
+          "en-US,en;q=0.9"
+        ]
+      ]
+    },
+    {
+      "method": "OPTIONS",
+      "protocol": "https",
+      "domainType": "CrossDomain",
+      "originType": "cross-site",
+      "resourceType": "Preflight",
+      "isRedirect": false,
+      "pathname": "/http-xhr/fetch-post-custom-headers.json",
+      "referer": "https://MainDomain/",
+      "rawHeaders": [
+        [
+          "Host",
+          "da.stagirite3.com:3021"
+        ],
+        [
+          "Connection",
+          "keep-alive"
+        ],
+        [
+          "Accept",
+          "*/*"
+        ],
+        [
+          "Access-Control-Request-Method",
+          "POST"
+        ],
+        [
+          "Access-Control-Request-Headers",
+          "x-header-sessionid,x-lower-sessionid,xb2iegvybrp"
+        ],
+        [
+          "Origin",
+          "https://da.stagirite2.com:3021"
+        ],
+        [
+          "User-Agent",
+          "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36"
+        ],
+        [
+          "Sec-Fetch-Mode",
+          "cors"
+        ],
+        [
+          "Sec-Fetch-Site",
+          "cross-site"
+        ],
+        [
+          "Sec-Fetch-Dest",
+          "empty"
+        ],
+        [
+          "Referer",
+          "https://da.stagirite2.com:3021/"
+        ],
+        [
+          "Accept-Encoding",
+          "gzip, deflate, br, zstd"
+        ],
+        [
+          "Accept-Language",
+          "en-US,en;q=0.9"
+        ]
+      ]
+    },
+    {
+      "method": "POST",
+      "protocol": "https",
+      "domainType": "CrossDomain",
+      "originType": "cross-site",
+      "resourceType": "Fetch",
+      "isRedirect": false,
+      "pathname": "/http-xhr/fetch-post-custom-headers.json",
+      "referer": "https://MainDomain/",
+      "rawHeaders": [
+        [
+          "Host",
+          "da.stagirite3.com:3021"
+        ],
+        [
+          "Connection",
+          "keep-alive"
+        ],
+        [
+          "Content-Length",
+          "83"
+        ],
+        [
+          "sec-ch-ua-platform",
+          "\"macOS\""
+        ],
+        [
+          "X-HeaDer-sessionId",
+          "f948wrmtx7q"
+        ],
+        [
+          "sec-ch-ua",
+          "\"Chromium\";v=\"158\", \"Not.A/Brand\";v=\"24\", \"Google Chrome\";v=\"158\""
+        ],
+        [
+          "sec-ch-ua-mobile",
+          "?0"
+        ],
+        [
+          "xb2iegvybrp",
+          "1"
+        ],
+        [
+          "x-lower-sessionid",
+          "xtpk9watmte"
         ],
         [
           "User-Agent",
@@ -3973,7 +3973,7 @@
         ],
         [
           "Access-Control-Request-Headers",
-          "jzfhmgzjkl,x-header-sessionid,x-lower-sessionid"
+          "x-header-sessionid,x-lower-sessionid,yqd9i0wl2dg"
         ],
         [
           "Origin",
@@ -4029,19 +4029,19 @@
         ],
         [
           "Content-Length",
-          "84"
+          "85"
         ],
         [
           "sec-ch-ua-platform",
           "\"macOS\""
         ],
         [
-          "jzfhmgzjkl",
+          "yqd9i0wl2dg",
           "1"
         ],
         [
           "X-HeaDer-sessionId",
-          "lb2b3grlgil"
+          "hwk8cwiwg7k"
         ],
         [
           "sec-ch-ua",
@@ -4053,7 +4053,7 @@
         ],
         [
           "x-lower-sessionid",
-          "1cellh224qy"
+          "jn9iu2xbdca"
         ],
         [
           "User-Agent",
@@ -4365,7 +4365,7 @@
         ],
         [
           "content-length",
-          "83"
+          "85"
         ],
         [
           "sec-ch-ua-platform",
@@ -4457,11 +4457,7 @@
         ],
         [
           "x-lower-sessionid",
-          "yfpurmna4ns"
-        ],
-        [
-          "lbi1bf18mk8",
-          "1"
+          "dgjojxmamo"
         ],
         [
           "user-agent",
@@ -4469,11 +4465,15 @@
         ],
         [
           "x-header-sessionid",
-          "bg8lo85hrtp"
+          "06vlc5qfrzp"
         ],
         [
           "sec-ch-ua",
           "\"Chromium\";v=\"158\", \"Not.A/Brand\";v=\"24\", \"Google Chrome\";v=\"158\""
+        ],
+        [
+          "xq9soa53mtq",
+          "1"
         ],
         [
           "sec-ch-ua-mobile",
@@ -4540,16 +4540,16 @@
           "/http-xhr/axios-custom-headers.json?sessionId=2"
         ],
         [
-          "xvwk08q5ipn",
-          "1"
-        ],
-        [
           "sec-ch-ua-platform",
           "\"macOS\""
         ],
         [
+          "7951gis8evm",
+          "1"
+        ],
+        [
           "x-header-sessionid",
-          "8kq9jx8mjbw"
+          "ittzg6gurd"
         ],
         [
           "sec-ch-ua",
@@ -4561,7 +4561,7 @@
         ],
         [
           "x-lower-sessionid",
-          "ziobqty58ck"
+          "06m25ef458fi"
         ],
         [
           "user-agent",
@@ -4629,19 +4629,15 @@
         ],
         [
           "content-length",
-          "86"
+          "84"
         ],
         [
           "sec-ch-ua-platform",
           "\"macOS\""
         ],
         [
-          "5jcvta9chpk",
-          "1"
-        ],
-        [
           "x-header-sessionid",
-          "be3kiygbmi6"
+          "10na0cbby0el"
         ],
         [
           "sec-ch-ua",
@@ -4653,7 +4649,11 @@
         ],
         [
           "x-lower-sessionid",
-          "hrh13zghy2o"
+          "a8dtz3hc5xs"
+        ],
+        [
+          "dr95d2kzj7a",
+          "1"
         ],
         [
           "user-agent",
@@ -4737,23 +4737,23 @@
         ],
         [
           "x-header-sessionid",
-          "8hx1aeax7d9"
+          "256t9y697f3"
         ],
         [
           "sec-ch-ua",
           "\"Chromium\";v=\"158\", \"Not.A/Brand\";v=\"24\", \"Google Chrome\";v=\"158\""
         ],
         [
+          "wtcj24ztav",
+          "1"
+        ],
+        [
           "sec-ch-ua-mobile",
           "?0"
         ],
         [
-          "4umnh8yrddu",
-          "1"
-        ],
-        [
           "x-lower-sessionid",
-          "1dj2pmgmvws"
+          "uj8qn4li139"
         ],
         [
           "user-agent",
@@ -4989,7 +4989,7 @@
         ],
         [
           "content-length",
-          "83"
+          "84"
         ],
         [
           "sec-ch-ua-platform",
@@ -5077,7 +5077,7 @@
         ],
         [
           "content-length",
-          "84"
+          "85"
         ],
         [
           "sec-ch-ua-platform",
@@ -5173,7 +5173,7 @@
         ],
         [
           "access-control-request-headers",
-          "f5xzit51clt,x-header-sessionid,x-lower-sessionid"
+          "2h8ejuyoti3,x-header-sessionid,x-lower-sessionid"
         ],
         [
           "origin",
@@ -5240,16 +5240,16 @@
           "/http-xhr/fetch-custom-headers.json?sessionId=2"
         ],
         [
+          "2h8ejuyoti3",
+          "1"
+        ],
+        [
           "sec-ch-ua-platform",
           "\"macOS\""
         ],
         [
           "x-lower-sessionid",
-          "p0pq3lbcoe8"
-        ],
-        [
-          "f5xzit51clt",
-          "1"
+          "rbx1l7qped"
         ],
         [
           "user-agent",
@@ -5257,7 +5257,7 @@
         ],
         [
           "x-header-sessionid",
-          "cqhoxwoy6v"
+          "9y9zd3g0tea"
         ],
         [
           "sec-ch-ua",
@@ -5341,7 +5341,7 @@
         ],
         [
           "access-control-request-headers",
-          "w3qrun92wh,x-header-sessionid,x-lower-sessionid"
+          "5idclgm5fy5,x-header-sessionid,x-lower-sessionid"
         ],
         [
           "origin",
@@ -5413,7 +5413,11 @@
         ],
         [
           "x-header-sessionid",
-          "btnn3stlpmi"
+          "ezc9bb92k8i"
+        ],
+        [
+          "5idclgm5fy5",
+          "1"
         ],
         [
           "sec-ch-ua",
@@ -5424,12 +5428,8 @@
           "?0"
         ],
         [
-          "w3qrun92wh",
-          "1"
-        ],
-        [
           "x-lower-sessionid",
-          "wg63x0299qg"
+          "e9fsj4vl7r6"
         ],
         [
           "user-agent",
@@ -5509,7 +5509,7 @@
         ],
         [
           "access-control-request-headers",
-          "fh2nox0jjfu,x-header-sessionid,x-lower-sessionid"
+          "spsyfyewyq8,x-header-sessionid,x-lower-sessionid"
         ],
         [
           "origin",
@@ -5577,19 +5577,15 @@
         ],
         [
           "content-length",
-          "81"
+          "86"
         ],
         [
           "sec-ch-ua-platform",
           "\"macOS\""
         ],
         [
-          "fh2nox0jjfu",
-          "1"
-        ],
-        [
           "x-header-sessionid",
-          "qzbfjt3l6f"
+          "ljra49t153"
         ],
         [
           "sec-ch-ua",
@@ -5601,7 +5597,7 @@
         ],
         [
           "x-lower-sessionid",
-          "ta7gvgu648n"
+          "ubegtcxqm8"
         ],
         [
           "user-agent",
@@ -5610,6 +5606,10 @@
         [
           "content-type",
           "text/plain;charset=UTF-8"
+        ],
+        [
+          "spsyfyewyq8",
+          "1"
         ],
         [
           "accept",
@@ -5685,7 +5685,7 @@
         ],
         [
           "access-control-request-headers",
-          "vqen7knrm2o,x-header-sessionid,x-lower-sessionid"
+          "pwhan4kikac,x-header-sessionid,x-lower-sessionid"
         ],
         [
           "origin",
@@ -5761,7 +5761,7 @@
         ],
         [
           "x-header-sessionid",
-          "7qbnlvonvlf"
+          "0wh5chwegzf"
         ],
         [
           "sec-ch-ua",
@@ -5772,12 +5772,8 @@
           "?0"
         ],
         [
-          "vqen7knrm2o",
-          "1"
-        ],
-        [
           "x-lower-sessionid",
-          "akz6vgmdv95"
+          "pjynbraixp"
         ],
         [
           "user-agent",
@@ -5790,6 +5786,10 @@
         [
           "content-type",
           "application/x-www-form-urlencoded"
+        ],
+        [
+          "pwhan4kikac",
+          "1"
         ],
         [
           "origin",
@@ -6013,7 +6013,7 @@
         ],
         [
           "content-length",
-          "85"
+          "83"
         ],
         [
           "sec-ch-ua-platform",
@@ -6197,7 +6197,7 @@
         ],
         [
           "access-control-request-headers",
-          "4hbqmi1qvsi,x-header-sessionid,x-lower-sessionid"
+          "bgxlksx394,x-header-sessionid,x-lower-sessionid"
         ],
         [
           "origin",
@@ -6269,27 +6269,27 @@
         ],
         [
           "x-lower-sessionid",
-          "b27l9k4ew5b"
-        ],
-        [
-          "4hbqmi1qvsi",
-          "1"
-        ],
-        [
-          "x-header-sessionid",
-          "d5upo8sfwf"
-        ],
-        [
-          "sec-ch-ua",
-          "\"Chromium\";v=\"158\", \"Not.A/Brand\";v=\"24\", \"Google Chrome\";v=\"158\""
+          "masnfvi7rja"
         ],
         [
           "user-agent",
           "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36"
         ],
         [
+          "x-header-sessionid",
+          "5j4xzhl8c1"
+        ],
+        [
+          "sec-ch-ua",
+          "\"Chromium\";v=\"158\", \"Not.A/Brand\";v=\"24\", \"Google Chrome\";v=\"158\""
+        ],
+        [
           "sec-ch-ua-mobile",
           "?0"
+        ],
+        [
+          "bgxlksx394",
+          "1"
         ],
         [
           "accept",
@@ -6365,7 +6365,7 @@
         ],
         [
           "access-control-request-headers",
-          "2e0lp0wh1xq,x-header-sessionid,x-lower-sessionid"
+          "1xfmr8brv9s,x-header-sessionid,x-lower-sessionid"
         ],
         [
           "origin",
@@ -6437,11 +6437,15 @@
         ],
         [
           "x-header-sessionid",
-          "dtvhlife07q"
+          "x0221nzpkwk"
         ],
         [
           "sec-ch-ua",
           "\"Chromium\";v=\"158\", \"Not.A/Brand\";v=\"24\", \"Google Chrome\";v=\"158\""
+        ],
+        [
+          "1xfmr8brv9s",
+          "1"
         ],
         [
           "sec-ch-ua-mobile",
@@ -6449,19 +6453,15 @@
         ],
         [
           "x-lower-sessionid",
-          "qom03pbcdk"
-        ],
-        [
-          "2e0lp0wh1xq",
-          "1"
-        ],
-        [
-          "accept",
-          "application/json, text/plain, */*"
+          "nrc9ah2rs7q"
         ],
         [
           "user-agent",
           "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36"
+        ],
+        [
+          "accept",
+          "application/json, text/plain, */*"
         ],
         [
           "origin",
@@ -6533,7 +6533,7 @@
         ],
         [
           "access-control-request-headers",
-          "x-header-sessionid,x-lower-sessionid,yw16xr4nkn8"
+          "8yj3bt7t3eq,x-header-sessionid,x-lower-sessionid"
         ],
         [
           "origin",
@@ -6601,19 +6601,19 @@
         ],
         [
           "content-length",
-          "83"
+          "84"
         ],
         [
           "sec-ch-ua-platform",
           "\"macOS\""
         ],
         [
-          "yw16xr4nkn8",
-          "1"
+          "x-header-sessionid",
+          "a6q6n2ul8w"
         ],
         [
-          "x-header-sessionid",
-          "ug49ip7772m"
+          "8yj3bt7t3eq",
+          "1"
         ],
         [
           "sec-ch-ua",
@@ -6625,7 +6625,7 @@
         ],
         [
           "x-lower-sessionid",
-          "wxtn6ff9i4r"
+          "35lf3z4a06t"
         ],
         [
           "user-agent",
@@ -6709,7 +6709,7 @@
         ],
         [
           "access-control-request-headers",
-          "wasshva66hd,x-header-sessionid,x-lower-sessionid"
+          "a2iz7fuwf7n,x-header-sessionid,x-lower-sessionid"
         ],
         [
           "origin",
@@ -6777,19 +6777,19 @@
         ],
         [
           "content-length",
-          "83"
+          "84"
         ],
         [
           "sec-ch-ua-platform",
           "\"macOS\""
         ],
         [
-          "x-header-sessionid",
-          "gmbqmybvne"
+          "a2iz7fuwf7n",
+          "1"
         ],
         [
-          "wasshva66hd",
-          "1"
+          "x-header-sessionid",
+          "t9f8u931uj"
         ],
         [
           "sec-ch-ua",
@@ -6801,7 +6801,7 @@
         ],
         [
           "x-lower-sessionid",
-          "fcfy37yc1np"
+          "w3c4zv9omiq"
         ],
         [
           "user-agent",
@@ -6846,6 +6846,92 @@
         [
           "priority",
           "u=1, i"
+        ]
+      ]
+    },
+    {
+      "method": "GET",
+      "protocol": "http",
+      "domainType": "CrossDomain",
+      "originType": "none",
+      "resourceType": "XHR",
+      "isRedirect": false,
+      "pathname": "/http-xhr/axios-nocustom-headers.json",
+      "rawHeaders": [
+        [
+          "Host",
+          "da.stagirite3.com:3020"
+        ],
+        [
+          "User-Agent",
+          "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/150.0.0.0 Safari/537.36"
+        ],
+        [
+          "Accept-Encoding",
+          "gzip, deflate, zstd"
+        ],
+        [
+          "Accept",
+          "*/*"
+        ],
+        [
+          "Via",
+          "1.1 muoxy-orange-nyc1-2-prod-20261217-182512 (squid/6.14)"
+        ],
+        [
+          "X-Forwarded-For",
+          "127.0.0.1"
+        ],
+        [
+          "Cache-Control",
+          "max-age=0"
+        ],
+        [
+          "Connection",
+          "keep-alive"
+        ]
+      ]
+    },
+    {
+      "method": "GET",
+      "protocol": "http",
+      "domainType": "SubDomain",
+      "originType": "none",
+      "resourceType": "XHR",
+      "isRedirect": false,
+      "pathname": "/http-xhr/axios-nocustom-headers.json",
+      "rawHeaders": [
+        [
+          "Host",
+          "sub.da.stagirite2.com:3020"
+        ],
+        [
+          "User-Agent",
+          "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/150.0.0.0 Safari/537.36"
+        ],
+        [
+          "Accept-Encoding",
+          "gzip, deflate, zstd"
+        ],
+        [
+          "Accept",
+          "*/*"
+        ],
+        [
+          "Via",
+          "1.1 muoxy-orange-sfo2-1-prod-20261217-234311 (squid/6.14)"
+        ],
+        [
+          "X-Forwarded-For",
+          "127.0.0.1"
+        ],
+        [
+          "Cache-Control",
+          "max-age=0"
+        ],
+        [
+          "Connection",
+          "keep-alive"
         ]
       ]
     }
