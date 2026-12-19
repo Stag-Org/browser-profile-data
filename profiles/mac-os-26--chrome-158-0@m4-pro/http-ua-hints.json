@@ -42,7 +42,7 @@
           ],
           [
             "sec-ch-dpr",
-            "1"
+            "2"
           ],
           [
             "sec-ch-ua-model",
@@ -51,6 +51,10 @@
           [
             "sec-ch-ua-mobile",
             "?0"
+          ],
+          [
+            "sec-ch-ua-form-factors",
+            "\"Desktop\""
           ],
           [
             "sec-ch-ua-bitness",
@@ -82,7 +86,7 @@
           ],
           [
             "sec-ch-viewport-height",
-            "918"
+            "952"
           ],
           [
             "ect",
@@ -98,7 +102,7 @@
           ],
           [
             "dpr",
-            "1"
+            "2"
           ],
           [
             "sec-ch-prefers-color-scheme",
@@ -110,7 +114,7 @@
           ],
           [
             "rtt",
-            "50"
+            "100"
           ],
           [
             "sec-ch-ua-platform-version",
@@ -186,7 +190,7 @@
           ],
           [
             "sec-ch-dpr",
-            "1"
+            "2"
           ],
           [
             "sec-ch-ua-model",
@@ -195,6 +199,10 @@
           [
             "sec-ch-ua-mobile",
             "?0"
+          ],
+          [
+            "sec-ch-ua-form-factors",
+            "\"Desktop\""
           ],
           [
             "sec-ch-ua-bitness",
@@ -226,7 +234,7 @@
           ],
           [
             "sec-ch-viewport-height",
-            "918"
+            "952"
           ],
           [
             "ect",
@@ -242,7 +250,7 @@
           ],
           [
             "dpr",
-            "1"
+            "2"
           ],
           [
             "sec-ch-prefers-color-scheme",
@@ -254,7 +262,7 @@
           ],
           [
             "rtt",
-            "50"
+            "100"
           ],
           [
             "sec-ch-ua-platform-version",
@@ -279,6 +287,270 @@
           [
             "Referer",
             "https://da.stagirite2.com:3015/http-ua-hints/?pageIndex=0&sessionId=2"
+          ],
+          [
+            "Accept-Encoding",
+            "gzip, deflate, br, zstd"
+          ],
+          [
+            "Accept-Language",
+            "en-US,en;q=0.9"
+          ]
+        ]
+      },
+      {
+        "method": "GET",
+        "protocol": "https",
+        "isRedirect": false,
+        "domainType": "SubDomain",
+        "originType": "same-site",
+        "resourceType": "Stylesheet",
+        "pathname": "/http-ua-hints/style.css",
+        "referer": "https://MainDomain/",
+        "rawHeaders": [
+          [
+            "Host",
+            "sub.da.stagirite2.com:3015"
+          ],
+          [
+            "Connection",
+            "keep-alive"
+          ],
+          [
+            "sec-ch-ua-platform",
+            "\"macOS\""
+          ],
+          [
+            "User-Agent",
+            "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36"
+          ],
+          [
+            "sec-ch-ua",
+            "\"Chromium\";v=\"158\", \"Not.A/Brand\";v=\"24\", \"Google Chrome\";v=\"158\""
+          ],
+          [
+            "sec-ch-ua-mobile",
+            "?0"
+          ],
+          [
+            "Accept",
+            "text/css,*/*;q=0.1"
+          ],
+          [
+            "Sec-Fetch-Site",
+            "same-site"
+          ],
+          [
+            "Sec-Fetch-Mode",
+            "no-cors"
+          ],
+          [
+            "Sec-Fetch-Dest",
+            "style"
+          ],
+          [
+            "Referer",
+            "https://da.stagirite2.com:3015/"
+          ],
+          [
+            "Accept-Encoding",
+            "gzip, deflate, br, zstd"
+          ],
+          [
+            "Accept-Language",
+            "en-US,en;q=0.9"
+          ]
+        ]
+      },
+      {
+        "method": "GET",
+        "protocol": "https",
+        "isRedirect": false,
+        "domainType": "SubDomain",
+        "originType": "same-site",
+        "resourceType": "Image",
+        "pathname": "/http-ua-hints/img.png",
+        "referer": "https://MainDomain/",
+        "rawHeaders": [
+          [
+            "Host",
+            "sub.da.stagirite2.com:3015"
+          ],
+          [
+            "Connection",
+            "keep-alive"
+          ],
+          [
+            "sec-ch-ua-platform",
+            "\"macOS\""
+          ],
+          [
+            "User-Agent",
+            "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36"
+          ],
+          [
+            "sec-ch-ua",
+            "\"Chromium\";v=\"158\", \"Not.A/Brand\";v=\"24\", \"Google Chrome\";v=\"158\""
+          ],
+          [
+            "sec-ch-ua-mobile",
+            "?0"
+          ],
+          [
+            "Accept",
+            "image/jxl,image/avif,image/webp,image/apng,image/svg+xml,image/*,*/*;q=0.8"
+          ],
+          [
+            "Sec-Fetch-Site",
+            "same-site"
+          ],
+          [
+            "Sec-Fetch-Mode",
+            "no-cors"
+          ],
+          [
+            "Sec-Fetch-Dest",
+            "image"
+          ],
+          [
+            "Referer",
+            "https://da.stagirite2.com:3015/"
+          ],
+          [
+            "Accept-Encoding",
+            "gzip, deflate, br, zstd"
+          ],
+          [
+            "Accept-Language",
+            "en-US,en;q=0.9"
+          ]
+        ]
+      },
+      {
+        "method": "GET",
+        "protocol": "https",
+        "isRedirect": false,
+        "domainType": "CrossDomain",
+        "originType": "cross-site",
+        "resourceType": "Stylesheet",
+        "pathname": "/http-ua-hints/style.css",
+        "referer": "https://MainDomain/",
+        "rawHeaders": [
+          [
+            "Host",
+            "da.stagirite3.com:3015"
+          ],
+          [
+            "Connection",
+            "keep-alive"
+          ],
+          [
+            "sec-ch-ua-platform",
+            "\"macOS\""
+          ],
+          [
+            "User-Agent",
+            "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36"
+          ],
+          [
+            "sec-ch-ua",
+            "\"Chromium\";v=\"158\", \"Not.A/Brand\";v=\"24\", \"Google Chrome\";v=\"158\""
+          ],
+          [
+            "sec-ch-ua-mobile",
+            "?0"
+          ],
+          [
+            "Accept",
+            "text/css,*/*;q=0.1"
+          ],
+          [
+            "Sec-Fetch-Site",
+            "cross-site"
+          ],
+          [
+            "Sec-Fetch-Mode",
+            "no-cors"
+          ],
+          [
+            "Sec-Fetch-Dest",
+            "style"
+          ],
+          [
+            "Sec-Fetch-Storage-Access",
+            "active"
+          ],
+          [
+            "Referer",
+            "https://da.stagirite2.com:3015/"
+          ],
+          [
+            "Accept-Encoding",
+            "gzip, deflate, br, zstd"
+          ],
+          [
+            "Accept-Language",
+            "en-US,en;q=0.9"
+          ]
+        ]
+      },
+      {
+        "method": "GET",
+        "protocol": "https",
+        "isRedirect": false,
+        "domainType": "CrossDomain",
+        "originType": "cross-site",
+        "resourceType": "Image",
+        "pathname": "/http-ua-hints/img.png",
+        "referer": "https://MainDomain/",
+        "rawHeaders": [
+          [
+            "Host",
+            "da.stagirite3.com:3015"
+          ],
+          [
+            "Connection",
+            "keep-alive"
+          ],
+          [
+            "sec-ch-ua-platform",
+            "\"macOS\""
+          ],
+          [
+            "User-Agent",
+            "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36"
+          ],
+          [
+            "sec-ch-ua",
+            "\"Chromium\";v=\"158\", \"Not.A/Brand\";v=\"24\", \"Google Chrome\";v=\"158\""
+          ],
+          [
+            "sec-ch-ua-mobile",
+            "?0"
+          ],
+          [
+            "Accept",
+            "image/jxl,image/avif,image/webp,image/apng,image/svg+xml,image/*,*/*;q=0.8"
+          ],
+          [
+            "Sec-Fetch-Site",
+            "cross-site"
+          ],
+          [
+            "Sec-Fetch-Mode",
+            "no-cors"
+          ],
+          [
+            "Sec-Fetch-Dest",
+            "image"
+          ],
+          [
+            "Sec-Fetch-Storage-Access",
+            "active"
+          ],
+          [
+            "Referer",
+            "https://da.stagirite2.com:3015/"
           ],
           [
             "Accept-Encoding",
@@ -363,338 +635,6 @@
         ]
       },
       {
-        "method": "GET",
-        "protocol": "https",
-        "isRedirect": false,
-        "domainType": "SubDomain",
-        "originType": "same-site",
-        "resourceType": "Stylesheet",
-        "pathname": "/http-ua-hints/style.css",
-        "referer": "https://MainDomain/",
-        "rawHeaders": [
-          [
-            "Host",
-            "sub.da.stagirite2.com:3015"
-          ],
-          [
-            "Connection",
-            "keep-alive"
-          ],
-          [
-            "sec-ch-ua-platform",
-            "\"macOS\""
-          ],
-          [
-            "User-Agent",
-            "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36"
-          ],
-          [
-            "sec-ch-ua",
-            "\"Chromium\";v=\"158\", \"Not.A/Brand\";v=\"24\", \"Google Chrome\";v=\"158\""
-          ],
-          [
-            "sec-ch-ua-mobile",
-            "?0"
-          ],
-          [
-            "Accept",
-            "text/css,*/*;q=0.1"
-          ],
-          [
-            "Sec-Fetch-Site",
-            "same-site"
-          ],
-          [
-            "Sec-Fetch-Mode",
-            "no-cors"
-          ],
-          [
-            "Sec-Fetch-Dest",
-            "style"
-          ],
-          [
-            "Referer",
-            "https://da.stagirite2.com:3015/"
-          ],
-          [
-            "Accept-Encoding",
-            "gzip, deflate, br, zstd"
-          ],
-          [
-            "Accept-Language",
-            "en-US,en;q=0.9"
-          ]
-        ]
-      },
-      {
-        "method": "GET",
-        "protocol": "https",
-        "isRedirect": false,
-        "domainType": "SubDomain",
-        "originType": "same-site",
-        "resourceType": "Image",
-        "pathname": "/http-ua-hints/img.png",
-        "referer": "https://MainDomain/",
-        "rawHeaders": [
-          [
-            "Host",
-            "sub.da.stagirite2.com:3015"
-          ],
-          [
-            "Connection",
-            "keep-alive"
-          ],
-          [
-            "sec-ch-ua-platform",
-            "\"macOS\""
-          ],
-          [
-            "User-Agent",
-            "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36"
-          ],
-          [
-            "sec-ch-ua",
-            "\"Chromium\";v=\"158\", \"Not.A/Brand\";v=\"24\", \"Google Chrome\";v=\"158\""
-          ],
-          [
-            "sec-ch-ua-mobile",
-            "?0"
-          ],
-          [
-            "Accept",
-            "image/jxl,image/avif,image/webp,image/apng,image/svg+xml,image/*,*/*;q=0.8"
-          ],
-          [
-            "Sec-Fetch-Site",
-            "same-site"
-          ],
-          [
-            "Sec-Fetch-Mode",
-            "no-cors"
-          ],
-          [
-            "Sec-Fetch-Dest",
-            "image"
-          ],
-          [
-            "Referer",
-            "https://da.stagirite2.com:3015/"
-          ],
-          [
-            "Accept-Encoding",
-            "gzip, deflate, br, zstd"
-          ],
-          [
-            "Accept-Language",
-            "en-US,en;q=0.9"
-          ]
-        ]
-      },
-      {
-        "method": "GET",
-        "protocol": "https",
-        "isRedirect": false,
-        "domainType": "CrossDomain",
-        "originType": "cross-site",
-        "resourceType": "Stylesheet",
-        "pathname": "/http-ua-hints/style.css",
-        "referer": "https://MainDomain/",
-        "rawHeaders": [
-          [
-            "Host",
-            "da.stagirite3.com:3015"
-          ],
-          [
-            "Connection",
-            "keep-alive"
-          ],
-          [
-            "sec-ch-ua-platform",
-            "\"macOS\""
-          ],
-          [
-            "User-Agent",
-            "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36"
-          ],
-          [
-            "sec-ch-ua",
-            "\"Chromium\";v=\"158\", \"Not.A/Brand\";v=\"24\", \"Google Chrome\";v=\"158\""
-          ],
-          [
-            "sec-ch-ua-mobile",
-            "?0"
-          ],
-          [
-            "Accept",
-            "text/css,*/*;q=0.1"
-          ],
-          [
-            "Sec-Fetch-Site",
-            "cross-site"
-          ],
-          [
-            "Sec-Fetch-Mode",
-            "no-cors"
-          ],
-          [
-            "Sec-Fetch-Dest",
-            "style"
-          ],
-          [
-            "Sec-Fetch-Storage-Access",
-            "active"
-          ],
-          [
-            "Referer",
-            "https://da.stagirite2.com:3015/"
-          ],
-          [
-            "Accept-Encoding",
-            "gzip, deflate, br, zstd"
-          ],
-          [
-            "Accept-Language",
-            "en-US,en;q=0.9"
-          ]
-        ]
-      },
-      {
-        "method": "GET",
-        "protocol": "https",
-        "isRedirect": false,
-        "domainType": "CrossDomain",
-        "originType": "cross-site",
-        "resourceType": "Image",
-        "pathname": "/http-ua-hints/img.png",
-        "referer": "https://MainDomain/",
-        "rawHeaders": [
-          [
-            "Host",
-            "da.stagirite3.com:3015"
-          ],
-          [
-            "Connection",
-            "keep-alive"
-          ],
-          [
-            "sec-ch-ua-platform",
-            "\"macOS\""
-          ],
-          [
-            "User-Agent",
-            "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36"
-          ],
-          [
-            "sec-ch-ua",
-            "\"Chromium\";v=\"158\", \"Not.A/Brand\";v=\"24\", \"Google Chrome\";v=\"158\""
-          ],
-          [
-            "sec-ch-ua-mobile",
-            "?0"
-          ],
-          [
-            "Accept",
-            "image/jxl,image/avif,image/webp,image/apng,image/svg+xml,image/*,*/*;q=0.8"
-          ],
-          [
-            "Sec-Fetch-Site",
-            "cross-site"
-          ],
-          [
-            "Sec-Fetch-Mode",
-            "no-cors"
-          ],
-          [
-            "Sec-Fetch-Dest",
-            "image"
-          ],
-          [
-            "Sec-Fetch-Storage-Access",
-            "active"
-          ],
-          [
-            "Referer",
-            "https://da.stagirite2.com:3015/"
-          ],
-          [
-            "Accept-Encoding",
-            "gzip, deflate, br, zstd"
-          ],
-          [
-            "Accept-Language",
-            "en-US,en;q=0.9"
-          ]
-        ]
-      },
-      {
-        "method": "GET",
-        "protocol": "https",
-        "isRedirect": false,
-        "domainType": "CrossDomain",
-        "originType": "same-origin",
-        "resourceType": "Stylesheet",
-        "pathname": "/http-ua-hints/style.css",
-        "referer": "https://CrossDomain/http-ua-hints/iframe?sessionId=X",
-        "rawHeaders": [
-          [
-            "Host",
-            "da.stagirite3.com:3015"
-          ],
-          [
-            "Connection",
-            "keep-alive"
-          ],
-          [
-            "sec-ch-ua-platform",
-            "\"macOS\""
-          ],
-          [
-            "User-Agent",
-            "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36"
-          ],
-          [
-            "sec-ch-ua",
-            "\"Chromium\";v=\"158\", \"Not.A/Brand\";v=\"24\", \"Google Chrome\";v=\"158\""
-          ],
-          [
-            "sec-ch-ua-mobile",
-            "?0"
-          ],
-          [
-            "Accept",
-            "text/css,*/*;q=0.1"
-          ],
-          [
-            "Sec-Fetch-Site",
-            "same-origin"
-          ],
-          [
-            "Sec-Fetch-Mode",
-            "no-cors"
-          ],
-          [
-            "Sec-Fetch-Dest",
-            "style"
-          ],
-          [
-            "Sec-Fetch-Storage-Access",
-            "active"
-          ],
-          [
-            "Referer",
-            "https://da.stagirite3.com:3015/http-ua-hints/iframe?sessionId=2"
-          ],
-          [
-            "Accept-Encoding",
-            "gzip, deflate, br, zstd"
-          ],
-          [
-            "Accept-Language",
-            "en-US,en;q=0.9"
-          ]
-        ]
-      },
-      {
         "method": "POST",
         "protocol": "https",
         "isRedirect": false,
@@ -738,7 +678,7 @@
           ],
           [
             "sec-ch-dpr",
-            "1"
+            "2"
           ],
           [
             "sec-ch-ua-model",
@@ -747,6 +687,10 @@
           [
             "sec-ch-ua-mobile",
             "?0"
+          ],
+          [
+            "sec-ch-ua-form-factors",
+            "\"Desktop\""
           ],
           [
             "sec-ch-ua-bitness",
@@ -782,7 +726,7 @@
           ],
           [
             "sec-ch-viewport-height",
-            "918"
+            "952"
           ],
           [
             "ect",
@@ -798,7 +742,7 @@
           ],
           [
             "dpr",
-            "1"
+            "2"
           ],
           [
             "sec-ch-prefers-color-scheme",
@@ -810,7 +754,7 @@
           ],
           [
             "rtt",
-            "50"
+            "100"
           ],
           [
             "sec-ch-ua-platform-version",
@@ -856,6 +800,74 @@
         "isRedirect": false,
         "domainType": "CrossDomain",
         "originType": "same-origin",
+        "resourceType": "Stylesheet",
+        "pathname": "/http-ua-hints/style.css",
+        "referer": "https://CrossDomain/http-ua-hints/iframe?sessionId=X",
+        "rawHeaders": [
+          [
+            "Host",
+            "da.stagirite3.com:3015"
+          ],
+          [
+            "Connection",
+            "keep-alive"
+          ],
+          [
+            "sec-ch-ua-platform",
+            "\"macOS\""
+          ],
+          [
+            "User-Agent",
+            "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36"
+          ],
+          [
+            "sec-ch-ua",
+            "\"Chromium\";v=\"158\", \"Not.A/Brand\";v=\"24\", \"Google Chrome\";v=\"158\""
+          ],
+          [
+            "sec-ch-ua-mobile",
+            "?0"
+          ],
+          [
+            "Accept",
+            "text/css,*/*;q=0.1"
+          ],
+          [
+            "Sec-Fetch-Site",
+            "same-origin"
+          ],
+          [
+            "Sec-Fetch-Mode",
+            "no-cors"
+          ],
+          [
+            "Sec-Fetch-Dest",
+            "style"
+          ],
+          [
+            "Sec-Fetch-Storage-Access",
+            "active"
+          ],
+          [
+            "Referer",
+            "https://da.stagirite3.com:3015/http-ua-hints/iframe?sessionId=2"
+          ],
+          [
+            "Accept-Encoding",
+            "gzip, deflate, br, zstd"
+          ],
+          [
+            "Accept-Language",
+            "en-US,en;q=0.9"
+          ]
+        ]
+      },
+      {
+        "method": "GET",
+        "protocol": "https",
+        "isRedirect": false,
+        "domainType": "CrossDomain",
+        "originType": "same-origin",
         "resourceType": "Image",
         "pathname": "/http-ua-hints/img.png",
         "referer": "https://CrossDomain/http-ua-hints/iframe?sessionId=X",
@@ -922,6 +934,142 @@
         "method": "GET",
         "protocol": "https",
         "isRedirect": false,
+        "domainType": "MainDomain",
+        "originType": "cross-site",
+        "resourceType": "Stylesheet",
+        "pathname": "/http-ua-hints/style.css",
+        "referer": "https://CrossDomain/",
+        "rawHeaders": [
+          [
+            "Host",
+            "da.stagirite2.com:3015"
+          ],
+          [
+            "Connection",
+            "keep-alive"
+          ],
+          [
+            "sec-ch-ua-platform",
+            "\"macOS\""
+          ],
+          [
+            "User-Agent",
+            "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36"
+          ],
+          [
+            "sec-ch-ua",
+            "\"Chromium\";v=\"158\", \"Not.A/Brand\";v=\"24\", \"Google Chrome\";v=\"158\""
+          ],
+          [
+            "sec-ch-ua-mobile",
+            "?0"
+          ],
+          [
+            "Accept",
+            "text/css,*/*;q=0.1"
+          ],
+          [
+            "Sec-Fetch-Site",
+            "cross-site"
+          ],
+          [
+            "Sec-Fetch-Mode",
+            "no-cors"
+          ],
+          [
+            "Sec-Fetch-Dest",
+            "style"
+          ],
+          [
+            "Sec-Fetch-Storage-Access",
+            "active"
+          ],
+          [
+            "Referer",
+            "https://da.stagirite3.com:3015/"
+          ],
+          [
+            "Accept-Encoding",
+            "gzip, deflate, br, zstd"
+          ],
+          [
+            "Accept-Language",
+            "en-US,en;q=0.9"
+          ]
+        ]
+      },
+      {
+        "method": "GET",
+        "protocol": "https",
+        "isRedirect": false,
+        "domainType": "MainDomain",
+        "originType": "cross-site",
+        "resourceType": "Image",
+        "pathname": "/http-ua-hints/img.png",
+        "referer": "https://CrossDomain/",
+        "rawHeaders": [
+          [
+            "Host",
+            "da.stagirite2.com:3015"
+          ],
+          [
+            "Connection",
+            "keep-alive"
+          ],
+          [
+            "sec-ch-ua-platform",
+            "\"macOS\""
+          ],
+          [
+            "User-Agent",
+            "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36"
+          ],
+          [
+            "sec-ch-ua",
+            "\"Chromium\";v=\"158\", \"Not.A/Brand\";v=\"24\", \"Google Chrome\";v=\"158\""
+          ],
+          [
+            "sec-ch-ua-mobile",
+            "?0"
+          ],
+          [
+            "Accept",
+            "image/jxl,image/avif,image/webp,image/apng,image/svg+xml,image/*,*/*;q=0.8"
+          ],
+          [
+            "Sec-Fetch-Site",
+            "cross-site"
+          ],
+          [
+            "Sec-Fetch-Mode",
+            "no-cors"
+          ],
+          [
+            "Sec-Fetch-Dest",
+            "image"
+          ],
+          [
+            "Sec-Fetch-Storage-Access",
+            "active"
+          ],
+          [
+            "Referer",
+            "https://da.stagirite3.com:3015/"
+          ],
+          [
+            "Accept-Encoding",
+            "gzip, deflate, br, zstd"
+          ],
+          [
+            "Accept-Language",
+            "en-US,en;q=0.9"
+          ]
+        ]
+      },
+      {
+        "method": "GET",
+        "protocol": "https",
+        "isRedirect": false,
         "domainType": "SubDomain",
         "originType": "cross-site",
         "resourceType": "Stylesheet",
@@ -1035,142 +1183,6 @@
           [
             "Sec-Fetch-Dest",
             "image"
-          ],
-          [
-            "Sec-Fetch-Storage-Access",
-            "active"
-          ],
-          [
-            "Referer",
-            "https://da.stagirite3.com:3015/"
-          ],
-          [
-            "Accept-Encoding",
-            "gzip, deflate, br, zstd"
-          ],
-          [
-            "Accept-Language",
-            "en-US,en;q=0.9"
-          ]
-        ]
-      },
-      {
-        "method": "GET",
-        "protocol": "https",
-        "isRedirect": false,
-        "domainType": "MainDomain",
-        "originType": "cross-site",
-        "resourceType": "Image",
-        "pathname": "/http-ua-hints/img.png",
-        "referer": "https://CrossDomain/",
-        "rawHeaders": [
-          [
-            "Host",
-            "da.stagirite2.com:3015"
-          ],
-          [
-            "Connection",
-            "keep-alive"
-          ],
-          [
-            "sec-ch-ua-platform",
-            "\"macOS\""
-          ],
-          [
-            "User-Agent",
-            "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36"
-          ],
-          [
-            "sec-ch-ua",
-            "\"Chromium\";v=\"158\", \"Not.A/Brand\";v=\"24\", \"Google Chrome\";v=\"158\""
-          ],
-          [
-            "sec-ch-ua-mobile",
-            "?0"
-          ],
-          [
-            "Accept",
-            "image/jxl,image/avif,image/webp,image/apng,image/svg+xml,image/*,*/*;q=0.8"
-          ],
-          [
-            "Sec-Fetch-Site",
-            "cross-site"
-          ],
-          [
-            "Sec-Fetch-Mode",
-            "no-cors"
-          ],
-          [
-            "Sec-Fetch-Dest",
-            "image"
-          ],
-          [
-            "Sec-Fetch-Storage-Access",
-            "active"
-          ],
-          [
-            "Referer",
-            "https://da.stagirite3.com:3015/"
-          ],
-          [
-            "Accept-Encoding",
-            "gzip, deflate, br, zstd"
-          ],
-          [
-            "Accept-Language",
-            "en-US,en;q=0.9"
-          ]
-        ]
-      },
-      {
-        "method": "GET",
-        "protocol": "https",
-        "isRedirect": false,
-        "domainType": "MainDomain",
-        "originType": "cross-site",
-        "resourceType": "Stylesheet",
-        "pathname": "/http-ua-hints/style.css",
-        "referer": "https://CrossDomain/",
-        "rawHeaders": [
-          [
-            "Host",
-            "da.stagirite2.com:3015"
-          ],
-          [
-            "Connection",
-            "keep-alive"
-          ],
-          [
-            "sec-ch-ua-platform",
-            "\"macOS\""
-          ],
-          [
-            "User-Agent",
-            "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36"
-          ],
-          [
-            "sec-ch-ua",
-            "\"Chromium\";v=\"158\", \"Not.A/Brand\";v=\"24\", \"Google Chrome\";v=\"158\""
-          ],
-          [
-            "sec-ch-ua-mobile",
-            "?0"
-          ],
-          [
-            "Accept",
-            "text/css,*/*;q=0.1"
-          ],
-          [
-            "Sec-Fetch-Site",
-            "cross-site"
-          ],
-          [
-            "Sec-Fetch-Mode",
-            "no-cors"
-          ],
-          [
-            "Sec-Fetch-Dest",
-            "style"
           ],
           [
             "Sec-Fetch-Storage-Access",
@@ -1408,7 +1420,7 @@
           ],
           [
             "sec-ch-viewport-height",
-            "918"
+            "952"
           ],
           [
             "rtt",
@@ -1461,6 +1473,10 @@
           [
             "sec-ch-ua-full-version-list",
             "\"Chromium\";v=\"158.0.8127.109\", \"Not.A/Brand\";v=\"24.0.0.0\", \"Google Chrome\";v=\"158.0.8127.109\""
+          ],
+          [
+            "sec-ch-ua-form-factors",
+            "\"Desktop\""
           ],
           [
             "sec-ch-prefers-color-scheme",
@@ -1552,7 +1568,7 @@
           ],
           [
             "sec-ch-dpr",
-            "1"
+            "2"
           ],
           [
             "sec-ch-ua-model",
@@ -1561,6 +1577,10 @@
           [
             "sec-ch-ua-mobile",
             "?0"
+          ],
+          [
+            "sec-ch-ua-form-factors",
+            "\"Desktop\""
           ],
           [
             "sec-ch-ua-bitness",
@@ -1592,7 +1612,7 @@
           ],
           [
             "sec-ch-viewport-height",
-            "918"
+            "952"
           ],
           [
             "ect",
@@ -1608,7 +1628,7 @@
           ],
           [
             "dpr",
-            "1"
+            "2"
           ],
           [
             "sec-ch-prefers-color-scheme",
@@ -1620,7 +1640,7 @@
           ],
           [
             "rtt",
-            "50"
+            "100"
           ],
           [
             "sec-ch-ua-platform-version",
@@ -1708,7 +1728,7 @@
           ],
           [
             "sec-ch-dpr",
-            "1"
+            "2"
           ],
           [
             "sec-ch-ua-model",
@@ -1717,6 +1737,10 @@
           [
             "sec-ch-ua-mobile",
             "?0"
+          ],
+          [
+            "sec-ch-ua-form-factors",
+            "\"Desktop\""
           ],
           [
             "sec-ch-ua-bitness",
@@ -1748,7 +1772,7 @@
           ],
           [
             "sec-ch-viewport-height",
-            "918"
+            "952"
           ],
           [
             "ect",
@@ -1764,7 +1788,7 @@
           ],
           [
             "dpr",
-            "1"
+            "2"
           ],
           [
             "sec-ch-prefers-color-scheme",
@@ -1776,7 +1800,7 @@
           ],
           [
             "rtt",
-            "50"
+            "100"
           ],
           [
             "sec-ch-ua-platform-version",
@@ -1820,8 +1844,8 @@
         "method": "GET",
         "protocol": "http2",
         "isRedirect": false,
-        "domainType": "SubDomain",
-        "originType": "same-site",
+        "domainType": "CrossDomain",
+        "originType": "cross-site",
         "resourceType": "Stylesheet",
         "pathname": "/http-ua-hints/style.css",
         "referer": "https://MainDomain/",
@@ -1832,7 +1856,7 @@
           ],
           [
             ":authority",
-            "sub.da.stagirite2.com:3016"
+            "da.stagirite3.com:3016"
           ],
           [
             ":scheme",
@@ -1864,7 +1888,7 @@
           ],
           [
             "sec-fetch-site",
-            "same-site"
+            "cross-site"
           ],
           [
             "sec-fetch-mode",
@@ -1873,6 +1897,10 @@
           [
             "sec-fetch-dest",
             "style"
+          ],
+          [
+            "sec-fetch-storage-access",
+            "active"
           ],
           [
             "referer",
@@ -1896,8 +1924,8 @@
         "method": "GET",
         "protocol": "http2",
         "isRedirect": false,
-        "domainType": "SubDomain",
-        "originType": "same-site",
+        "domainType": "CrossDomain",
+        "originType": "cross-site",
         "resourceType": "Image",
         "pathname": "/http-ua-hints/img.png",
         "referer": "https://MainDomain/",
@@ -1908,7 +1936,7 @@
           ],
           [
             ":authority",
-            "sub.da.stagirite2.com:3016"
+            "da.stagirite3.com:3016"
           ],
           [
             ":scheme",
@@ -1940,7 +1968,7 @@
           ],
           [
             "sec-fetch-site",
-            "same-site"
+            "cross-site"
           ],
           [
             "sec-fetch-mode",
@@ -1949,6 +1977,10 @@
           [
             "sec-fetch-dest",
             "image"
+          ],
+          [
+            "sec-fetch-storage-access",
+            "active"
           ],
           [
             "referer",
@@ -1972,8 +2004,8 @@
         "method": "GET",
         "protocol": "http2",
         "isRedirect": false,
-        "domainType": "CrossDomain",
-        "originType": "cross-site",
+        "domainType": "SubDomain",
+        "originType": "same-site",
         "resourceType": "Stylesheet",
         "pathname": "/http-ua-hints/style.css",
         "referer": "https://MainDomain/",
@@ -1984,7 +2016,7 @@
           ],
           [
             ":authority",
-            "da.stagirite3.com:3016"
+            "sub.da.stagirite2.com:3016"
           ],
           [
             ":scheme",
@@ -2016,7 +2048,7 @@
           ],
           [
             "sec-fetch-site",
-            "cross-site"
+            "same-site"
           ],
           [
             "sec-fetch-mode",
@@ -2025,10 +2057,6 @@
           [
             "sec-fetch-dest",
             "style"
-          ],
-          [
-            "sec-fetch-storage-access",
-            "active"
           ],
           [
             "referer",
@@ -2052,8 +2080,8 @@
         "method": "GET",
         "protocol": "http2",
         "isRedirect": false,
-        "domainType": "CrossDomain",
-        "originType": "cross-site",
+        "domainType": "SubDomain",
+        "originType": "same-site",
         "resourceType": "Image",
         "pathname": "/http-ua-hints/img.png",
         "referer": "https://MainDomain/",
@@ -2064,7 +2092,7 @@
           ],
           [
             ":authority",
-            "da.stagirite3.com:3016"
+            "sub.da.stagirite2.com:3016"
           ],
           [
             ":scheme",
@@ -2096,7 +2124,7 @@
           ],
           [
             "sec-fetch-site",
-            "cross-site"
+            "same-site"
           ],
           [
             "sec-fetch-mode",
@@ -2105,10 +2133,6 @@
           [
             "sec-fetch-dest",
             "image"
-          ],
-          [
-            "sec-fetch-storage-access",
-            "active"
           ],
           [
             "referer",
@@ -2264,7 +2288,7 @@
           ],
           [
             "sec-ch-dpr",
-            "1"
+            "2"
           ],
           [
             "sec-ch-ua-model",
@@ -2273,6 +2297,10 @@
           [
             "sec-ch-ua-mobile",
             "?0"
+          ],
+          [
+            "sec-ch-ua-form-factors",
+            "\"Desktop\""
           ],
           [
             "sec-ch-ua-bitness",
@@ -2308,7 +2336,7 @@
           ],
           [
             "sec-ch-viewport-height",
-            "918"
+            "952"
           ],
           [
             "ect",
@@ -2324,7 +2352,7 @@
           ],
           [
             "dpr",
-            "1"
+            "2"
           ],
           [
             "sec-ch-prefers-color-scheme",
@@ -2336,7 +2364,7 @@
           ],
           [
             "rtt",
-            "50"
+            "100"
           ],
           [
             "sec-ch-ua-platform-version",
@@ -2544,86 +2572,6 @@
         "method": "GET",
         "protocol": "http2",
         "isRedirect": false,
-        "domainType": "MainDomain",
-        "originType": "cross-site",
-        "resourceType": "Stylesheet",
-        "pathname": "/http-ua-hints/style.css",
-        "referer": "https://CrossDomain/",
-        "rawHeaders": [
-          [
-            ":method",
-            "GET"
-          ],
-          [
-            ":authority",
-            "da.stagirite2.com:3016"
-          ],
-          [
-            ":scheme",
-            "https"
-          ],
-          [
-            ":path",
-            "/http-ua-hints/style.css?sessionId=2"
-          ],
-          [
-            "sec-ch-ua-platform",
-            "\"macOS\""
-          ],
-          [
-            "user-agent",
-            "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36"
-          ],
-          [
-            "sec-ch-ua",
-            "\"Chromium\";v=\"158\", \"Not.A/Brand\";v=\"24\", \"Google Chrome\";v=\"158\""
-          ],
-          [
-            "sec-ch-ua-mobile",
-            "?0"
-          ],
-          [
-            "accept",
-            "text/css,*/*;q=0.1"
-          ],
-          [
-            "sec-fetch-site",
-            "cross-site"
-          ],
-          [
-            "sec-fetch-mode",
-            "no-cors"
-          ],
-          [
-            "sec-fetch-dest",
-            "style"
-          ],
-          [
-            "sec-fetch-storage-access",
-            "active"
-          ],
-          [
-            "referer",
-            "https://da.stagirite3.com:3016/"
-          ],
-          [
-            "accept-encoding",
-            "gzip, deflate, br, zstd"
-          ],
-          [
-            "accept-language",
-            "en-US,en;q=0.9"
-          ],
-          [
-            "priority",
-            "u=0"
-          ]
-        ]
-      },
-      {
-        "method": "GET",
-        "protocol": "http2",
-        "isRedirect": false,
         "domainType": "SubDomain",
         "originType": "cross-site",
         "resourceType": "Stylesheet",
@@ -2704,7 +2652,7 @@
         "method": "GET",
         "protocol": "http2",
         "isRedirect": false,
-        "domainType": "MainDomain",
+        "domainType": "SubDomain",
         "originType": "cross-site",
         "resourceType": "Image",
         "pathname": "/http-ua-hints/img.png",
@@ -2716,7 +2664,7 @@
           ],
           [
             ":authority",
-            "da.stagirite2.com:3016"
+            "sub.da.stagirite2.com:3016"
           ],
           [
             ":scheme",
@@ -2784,7 +2732,87 @@
         "method": "GET",
         "protocol": "http2",
         "isRedirect": false,
-        "domainType": "SubDomain",
+        "domainType": "MainDomain",
+        "originType": "cross-site",
+        "resourceType": "Stylesheet",
+        "pathname": "/http-ua-hints/style.css",
+        "referer": "https://CrossDomain/",
+        "rawHeaders": [
+          [
+            ":method",
+            "GET"
+          ],
+          [
+            ":authority",
+            "da.stagirite2.com:3016"
+          ],
+          [
+            ":scheme",
+            "https"
+          ],
+          [
+            ":path",
+            "/http-ua-hints/style.css?sessionId=2"
+          ],
+          [
+            "sec-ch-ua-platform",
+            "\"macOS\""
+          ],
+          [
+            "user-agent",
+            "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36"
+          ],
+          [
+            "sec-ch-ua",
+            "\"Chromium\";v=\"158\", \"Not.A/Brand\";v=\"24\", \"Google Chrome\";v=\"158\""
+          ],
+          [
+            "sec-ch-ua-mobile",
+            "?0"
+          ],
+          [
+            "accept",
+            "text/css,*/*;q=0.1"
+          ],
+          [
+            "sec-fetch-site",
+            "cross-site"
+          ],
+          [
+            "sec-fetch-mode",
+            "no-cors"
+          ],
+          [
+            "sec-fetch-dest",
+            "style"
+          ],
+          [
+            "sec-fetch-storage-access",
+            "active"
+          ],
+          [
+            "referer",
+            "https://da.stagirite3.com:3016/"
+          ],
+          [
+            "accept-encoding",
+            "gzip, deflate, br, zstd"
+          ],
+          [
+            "accept-language",
+            "en-US,en;q=0.9"
+          ],
+          [
+            "priority",
+            "u=0"
+          ]
+        ]
+      },
+      {
+        "method": "GET",
+        "protocol": "http2",
+        "isRedirect": false,
+        "domainType": "MainDomain",
         "originType": "cross-site",
         "resourceType": "Image",
         "pathname": "/http-ua-hints/img.png",
@@ -2796,7 +2824,7 @@
           ],
           [
             ":authority",
-            "sub.da.stagirite2.com:3016"
+            "da.stagirite2.com:3016"
           ],
           [
             ":scheme",
@@ -3009,6 +3037,7 @@
       "sec-ch-ua-wow64",
       "sec-ch-ua-model",
       "ua-model",
+      "sec-ch-ua-form-factors",
       "sec-ch-lang",
       "lang",
       "sec-ch-save-data",
