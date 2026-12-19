@@ -19,6 +19,12 @@
         "http-SameDomain--SameSiteNone=0; SameSite=None",
         "http-SameDomain--RootPath-Secure=0; Secure; Path=/",
         "http-SameDomain--SameSiteNone-Secure=0; SameSite=None; Secure",
+        "__Host-http-SameDomain--HostPrefix=0; Secure; Path=/",
+        "__Host-http-SameDomain--HostPrefix-NoPath=0; Secure",
+        "__Secure-http-SameDomain--SecurePrefix=0; Secure",
+        "__Secure-http-SameDomain--SecurePrefix-NotSecure=0",
+        "http-SameDomain--Partitioned=0; Secure; SameSite=None; Partitioned; Path=/",
+        "__Host-http-SameDomain--HostPrefix-WithDomain=0; Secure; Path=/; Domain=MainDomain",
         "http-SameDomain--HttpOnly-MainDomain=0; HttpOnly; Domain=MainDomain",
         "http-SameDomain--MainDomain-SameSiteNone=0; SameSite=None; Domain=MainDomain",
         "http-SameDomain--MainDomain-Secure-SameSiteLax=0; Secure; SameSite=Lax; Domain=MainDomain",
@@ -93,7 +99,12 @@
         "http-CrossDomainRedirect--SameSiteStrict-Secure=0; SameSite=Strict; Secure",
         "http-CrossDomainRedirect--SameSiteNone=0; SameSite=None",
         "http-CrossDomainRedirect--RootPath-Secure=0; Secure; Path=/",
-        "http-CrossDomainRedirect--SameSiteNone-Secure=0; SameSite=None; Secure"
+        "http-CrossDomainRedirect--SameSiteNone-Secure=0; SameSite=None; Secure",
+        "__Host-http-CrossDomainRedirect--HostPrefix=0; Secure; Path=/",
+        "__Host-http-CrossDomainRedirect--HostPrefix-NoPath=0; Secure",
+        "__Secure-http-CrossDomainRedirect--SecurePrefix=0; Secure",
+        "__Secure-http-CrossDomainRedirect--SecurePrefix-NotSecure=0",
+        "http-CrossDomainRedirect--Partitioned=0; Secure; SameSite=None; Partitioned; Path=/"
       ],
       "url": "http://CrossDomain/http-basic-cookies/setAndRedirectToNextPage?pageIndex=3&sessionId=X"
     },
@@ -122,6 +133,12 @@
         "http-SubDomainRedirect--SameSiteNone=0; SameSite=None",
         "http-SubDomainRedirect--RootPath-Secure=0; Secure; Path=/",
         "http-SubDomainRedirect--SameSiteNone-Secure=0; SameSite=None; Secure",
+        "__Host-http-SubDomainRedirect--HostPrefix=0; Secure; Path=/",
+        "__Host-http-SubDomainRedirect--HostPrefix-NoPath=0; Secure",
+        "__Secure-http-SubDomainRedirect--SecurePrefix=0; Secure",
+        "__Secure-http-SubDomainRedirect--SecurePrefix-NotSecure=0",
+        "http-SubDomainRedirect--Partitioned=0; Secure; SameSite=None; Partitioned; Path=/",
+        "__Host-http-SubDomainRedirect--HostPrefix-WithDomain=0; Secure; Path=/; Domain=MainDomain",
         "http-SubDomainRedirect--HttpOnly-MainDomain=0; HttpOnly; Domain=MainDomain",
         "http-SubDomainRedirect--MainDomain-SameSiteNone=0; SameSite=None; Domain=MainDomain",
         "http-SubDomainRedirect--MainDomain-Secure-SameSiteLax=0; Secure; SameSite=Lax; Domain=MainDomain",
@@ -157,6 +174,12 @@
         "http-SubDomain--SameSiteNone=0; SameSite=None",
         "http-SubDomain--RootPath-Secure=0; Secure; Path=/",
         "http-SubDomain--SameSiteNone-Secure=0; SameSite=None; Secure",
+        "__Host-http-SubDomain--HostPrefix=0; Secure; Path=/",
+        "__Host-http-SubDomain--HostPrefix-NoPath=0; Secure",
+        "__Secure-http-SubDomain--SecurePrefix=0; Secure",
+        "__Secure-http-SubDomain--SecurePrefix-NotSecure=0",
+        "http-SubDomain--Partitioned=0; Secure; SameSite=None; Partitioned; Path=/",
+        "__Host-http-SubDomain--HostPrefix-WithDomain=0; Secure; Path=/; Domain=MainDomain",
         "http-SubDomain--HttpOnly-MainDomain=0; HttpOnly; Domain=MainDomain",
         "http-SubDomain--MainDomain-SameSiteNone=0; SameSite=None; Domain=MainDomain",
         "http-SubDomain--MainDomain-Secure-SameSiteLax=0; Secure; SameSite=Lax; Domain=MainDomain",
@@ -191,7 +214,12 @@
         "http-CrossDomain--SameSiteStrict-Secure=0; SameSite=Strict; Secure",
         "http-CrossDomain--SameSiteNone=0; SameSite=None",
         "http-CrossDomain--RootPath-Secure=0; Secure; Path=/",
-        "http-CrossDomain--SameSiteNone-Secure=0; SameSite=None; Secure"
+        "http-CrossDomain--SameSiteNone-Secure=0; SameSite=None; Secure",
+        "__Host-http-CrossDomain--HostPrefix=0; Secure; Path=/",
+        "__Host-http-CrossDomain--HostPrefix-NoPath=0; Secure",
+        "__Secure-http-CrossDomain--SecurePrefix=0; Secure",
+        "__Secure-http-CrossDomain--SecurePrefix-NotSecure=0",
+        "http-CrossDomain--Partitioned=0; Secure; SameSite=None; Partitioned; Path=/"
       ],
       "url": "http://CrossDomain/http-basic-cookies/set?pageIndex=9&sessionId=X"
     },
@@ -220,6 +248,12 @@
         "https-SameDomain--SameSiteNone=0; SameSite=None",
         "https-SameDomain--RootPath-Secure=0; Secure; Path=/",
         "https-SameDomain--SameSiteNone-Secure=0; SameSite=None; Secure",
+        "__Host-https-SameDomain--HostPrefix=0; Secure; Path=/",
+        "__Host-https-SameDomain--HostPrefix-NoPath=0; Secure",
+        "__Secure-https-SameDomain--SecurePrefix=0; Secure",
+        "__Secure-https-SameDomain--SecurePrefix-NotSecure=0",
+        "https-SameDomain--Partitioned=0; Secure; SameSite=None; Partitioned; Path=/",
+        "__Host-https-SameDomain--HostPrefix-WithDomain=0; Secure; Path=/; Domain=MainDomain",
         "https-SameDomain--HttpOnly-MainDomain=0; HttpOnly; Domain=MainDomain",
         "https-SameDomain--MainDomain-SameSiteNone=0; SameSite=None; Domain=MainDomain",
         "https-SameDomain--MainDomain-Secure-SameSiteLax=0; Secure; SameSite=Lax; Domain=MainDomain",
@@ -250,12 +284,15 @@
         "https-SameDomain--SameSiteStrict": "0",
         "https-SameDomain--SameSiteStrict-Secure": "0",
         "https-SameDomain--SameSiteNone-Secure": "0",
+        "__Secure-https-SameDomain--SecurePrefix": "0",
         "https-SameDomain--HttpOnly-MainDomain": "0",
         "https-SameDomain--MainDomain-Secure-SameSiteLax": "0",
         "https-SameDomain--MainDomain-Secure-SameSiteStrict": "0",
         "https-SameDomain--MainDomain-Secure-SameSiteNone": "0",
         "https-SameDomain--JsCookies": "0",
-        "https-SameDomain--RootPath-Secure": "0"
+        "https-SameDomain--RootPath-Secure": "0",
+        "__Host-https-SameDomain--HostPrefix": "0",
+        "https-SameDomain--Partitioned": "0"
       },
       "url": "https://MainDomain/http-basic-cookies/saveLoadAssetsAndReadFromJs?pageIndex=12&sessionId=X"
     },
@@ -272,12 +309,15 @@
         "https-SameDomain--SameSiteStrict": "0",
         "https-SameDomain--SameSiteStrict-Secure": "0",
         "https-SameDomain--SameSiteNone-Secure": "0",
+        "__Secure-https-SameDomain--SecurePrefix": "0",
         "https-SameDomain--HttpOnly-MainDomain": "0",
         "https-SameDomain--MainDomain-Secure-SameSiteLax": "0",
         "https-SameDomain--MainDomain-Secure-SameSiteStrict": "0",
         "https-SameDomain--MainDomain-Secure-SameSiteNone": "0",
         "https-SameDomain--JsCookies": "0",
-        "https-SameDomain--RootPath-Secure": "0"
+        "https-SameDomain--RootPath-Secure": "0",
+        "__Host-https-SameDomain--HostPrefix": "0",
+        "https-SameDomain--Partitioned": "0"
       },
       "url": "https://MainDomain/http-basic-cookies/test.css?sessionId=X"
     },
@@ -293,11 +333,14 @@
         "https-SameDomain--SameSiteStrict": "0",
         "https-SameDomain--SameSiteStrict-Secure": "0",
         "https-SameDomain--SameSiteNone-Secure": "0",
+        "__Secure-https-SameDomain--SecurePrefix": "0",
         "https-SameDomain--MainDomain-Secure-SameSiteLax": "0",
         "https-SameDomain--MainDomain-Secure-SameSiteStrict": "0",
         "https-SameDomain--MainDomain-Secure-SameSiteNone": "0",
         "https-SameDomain--JsCookies": "0",
-        "https-SameDomain--RootPath-Secure": "0"
+        "https-SameDomain--RootPath-Secure": "0",
+        "__Host-https-SameDomain--HostPrefix": "0",
+        "https-SameDomain--Partitioned": "0"
       },
       "url": "https://MainDomain/http-basic-cookies/saveFromJs?sessionId=X"
     },
@@ -318,7 +361,12 @@
         "https-CrossDomainRedirect--SameSiteStrict-Secure=0; SameSite=Strict; Secure",
         "https-CrossDomainRedirect--SameSiteNone=0; SameSite=None",
         "https-CrossDomainRedirect--RootPath-Secure=0; Secure; Path=/",
-        "https-CrossDomainRedirect--SameSiteNone-Secure=0; SameSite=None; Secure"
+        "https-CrossDomainRedirect--SameSiteNone-Secure=0; SameSite=None; Secure",
+        "__Host-https-CrossDomainRedirect--HostPrefix=0; Secure; Path=/",
+        "__Host-https-CrossDomainRedirect--HostPrefix-NoPath=0; Secure",
+        "__Secure-https-CrossDomainRedirect--SecurePrefix=0; Secure",
+        "__Secure-https-CrossDomainRedirect--SecurePrefix-NotSecure=0",
+        "https-CrossDomainRedirect--Partitioned=0; Secure; SameSite=None; Partitioned; Path=/"
       ],
       "url": "https://CrossDomain/http-basic-cookies/setAndRedirectToNextPage?pageIndex=14&sessionId=X"
     },
@@ -347,6 +395,12 @@
         "https-SubDomainRedirect--SameSiteNone=0; SameSite=None",
         "https-SubDomainRedirect--RootPath-Secure=0; Secure; Path=/",
         "https-SubDomainRedirect--SameSiteNone-Secure=0; SameSite=None; Secure",
+        "__Host-https-SubDomainRedirect--HostPrefix=0; Secure; Path=/",
+        "__Host-https-SubDomainRedirect--HostPrefix-NoPath=0; Secure",
+        "__Secure-https-SubDomainRedirect--SecurePrefix=0; Secure",
+        "__Secure-https-SubDomainRedirect--SecurePrefix-NotSecure=0",
+        "https-SubDomainRedirect--Partitioned=0; Secure; SameSite=None; Partitioned; Path=/",
+        "__Host-https-SubDomainRedirect--HostPrefix-WithDomain=0; Secure; Path=/; Domain=MainDomain",
         "https-SubDomainRedirect--HttpOnly-MainDomain=0; HttpOnly; Domain=MainDomain",
         "https-SubDomainRedirect--MainDomain-SameSiteNone=0; SameSite=None; Domain=MainDomain",
         "https-SubDomainRedirect--MainDomain-Secure-SameSiteLax=0; Secure; SameSite=Lax; Domain=MainDomain",
@@ -385,6 +439,12 @@
         "https-SubDomain--SameSiteNone=0; SameSite=None",
         "https-SubDomain--RootPath-Secure=0; Secure; Path=/",
         "https-SubDomain--SameSiteNone-Secure=0; SameSite=None; Secure",
+        "__Host-https-SubDomain--HostPrefix=0; Secure; Path=/",
+        "__Host-https-SubDomain--HostPrefix-NoPath=0; Secure",
+        "__Secure-https-SubDomain--SecurePrefix=0; Secure",
+        "__Secure-https-SubDomain--SecurePrefix-NotSecure=0",
+        "https-SubDomain--Partitioned=0; Secure; SameSite=None; Partitioned; Path=/",
+        "__Host-https-SubDomain--HostPrefix-WithDomain=0; Secure; Path=/; Domain=MainDomain",
         "https-SubDomain--HttpOnly-MainDomain=0; HttpOnly; Domain=MainDomain",
         "https-SubDomain--MainDomain-SameSiteNone=0; SameSite=None; Domain=MainDomain",
         "https-SubDomain--MainDomain-Secure-SameSiteLax=0; Secure; SameSite=Lax; Domain=MainDomain",
@@ -422,7 +482,12 @@
         "https-CrossDomain--SameSiteStrict-Secure=0; SameSite=Strict; Secure",
         "https-CrossDomain--SameSiteNone=0; SameSite=None",
         "https-CrossDomain--RootPath-Secure=0; Secure; Path=/",
-        "https-CrossDomain--SameSiteNone-Secure=0; SameSite=None; Secure"
+        "https-CrossDomain--SameSiteNone-Secure=0; SameSite=None; Secure",
+        "__Host-https-CrossDomain--HostPrefix=0; Secure; Path=/",
+        "__Host-https-CrossDomain--HostPrefix-NoPath=0; Secure",
+        "__Secure-https-CrossDomain--SecurePrefix=0; Secure",
+        "__Secure-https-CrossDomain--SecurePrefix-NotSecure=0",
+        "https-CrossDomain--Partitioned=0; Secure; SameSite=None; Partitioned; Path=/"
       ],
       "url": "https://CrossDomain/http-basic-cookies/set?pageIndex=20&sessionId=X"
     },
@@ -432,6 +497,52 @@
       "httpProtocol": "https",
       "cookies": {},
       "url": "https://MainDomain/http-basic-cookies/save?pageIndex=21&sessionId=X"
+    },
+    {
+      "group": "ThirdPartyIframe",
+      "setter": "HttpHeader",
+      "httpProtocol": "https",
+      "cookies": [
+        "https-ThirdPartyIframe--Basic=0",
+        "https-ThirdPartyIframe--ToBeExpired=start;",
+        "https-ThirdPartyIframe--ToBeExpired=start; expires=Thu, 01 Jan 1970 00:00:00 GMT",
+        "https-ThirdPartyIframe--Secure=0; Secure",
+        "https-ThirdPartyIframe--HttpOnly=0; HttpOnly",
+        "https-ThirdPartyIframe--Expired=0; expires=Thu, 01 Jan 1970 00:00:00 GMT",
+        "https-ThirdPartyIframe--SameSiteLax=0; SameSite=Lax",
+        "https-ThirdPartyIframe--SameSiteLax-Secure=0; SameSite=Lax; Secure",
+        "https-ThirdPartyIframe--SameSiteStrict=0; SameSite=Strict",
+        "https-ThirdPartyIframe--SameSiteStrict-Secure=0; SameSite=Strict; Secure",
+        "https-ThirdPartyIframe--SameSiteNone=0; SameSite=None",
+        "https-ThirdPartyIframe--RootPath-Secure=0; Secure; Path=/",
+        "https-ThirdPartyIframe--SameSiteNone-Secure=0; SameSite=None; Secure",
+        "__Host-https-ThirdPartyIframe--HostPrefix=0; Secure; Path=/",
+        "__Host-https-ThirdPartyIframe--HostPrefix-NoPath=0; Secure",
+        "__Secure-https-ThirdPartyIframe--SecurePrefix=0; Secure",
+        "__Secure-https-ThirdPartyIframe--SecurePrefix-NotSecure=0",
+        "https-ThirdPartyIframe--Partitioned=0; Secure; SameSite=None; Partitioned; Path=/"
+      ],
+      "url": "https://CrossDomain/http-basic-cookies/thirdPartyIframe?sessionId=X"
+    },
+    {
+      "group": "ThirdPartyIframe",
+      "getter": "HttpHeader",
+      "httpProtocol": "https",
+      "cookies": {
+        "https-ThirdPartyIframe--SameSiteNone-Secure": "0",
+        "https-ThirdPartyIframe--Partitioned": "0"
+      },
+      "url": "https://CrossDomain/http-basic-cookies/thirdPartySave?sessionId=X"
+    },
+    {
+      "group": "ThirdPartyIframe",
+      "getter": "JsScript",
+      "httpProtocol": "https",
+      "cookies": {
+        "https-ThirdPartyIframe--SameSiteNone-Secure": "0",
+        "https-ThirdPartyIframe--Partitioned": "0"
+      },
+      "url": "https://CrossDomain/http-basic-cookies/thirdPartySaveFromJs?sessionId=X"
     }
   ]
 }
