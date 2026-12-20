@@ -1,0 +1,13 @@
+{
+  "userAgentId": "windows-11--chrome-158-0",
+  "data": {
+    "https": {
+      "gathered": true,
+      "hostCandidates": [
+        "mdns"
+      ],
+      "publicAddress": "none",
+      "stunServerAddress": "not-seen"
+    }
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "userAgentId": "mac-os-13--chrome-158-0",
+  "data": {
+    "https": {
+      "gathered": true,
+      "hostCandidates": [
+        "mdns"
+      ],
+      "publicAddress": "none",
+      "stunServerAddress": "not-seen"
+    }
+  }
+}

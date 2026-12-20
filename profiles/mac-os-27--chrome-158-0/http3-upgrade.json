@@ -1,7 +1,8 @@
 {
   "userAgentId": "mac-os-27--chrome-158-0",
   "data": {
-    "ttl": 64,
-    "windowSize": 65535
+    "https": {
+      "attempted": false
+    }
   }
 }
