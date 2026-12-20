@@ -1,0 +1,22 @@
+{
+  "userAgentId": "mac-os-26--chrome-158-0",
+  "data": {
+    "ipVersion": 4,
+    "ttl": 64,
+    "windowSize": 65535,
+    "options": [
+      "mss",
+      "nop",
+      "wscale",
+      "nop",
+      "nop",
+      "TS",
+      "sackOK",
+      "eol"
+    ],
+    "mss": 1460,
+    "windowScale": 6,
+    "ecn": true,
+    "ja4t": "65535_2-1-3-1-1-8-4-0_1460_6"
+  }
+}
