@@ -6,8 +6,8 @@
       "hostCandidates": [
         "mdns"
       ],
-      "publicAddress": "none",
-      "stunServerAddress": "not-seen"
+      "publicAddress": "matches-connection",
+      "stunServerAddress": "matches-candidate"
     }
   }
 }

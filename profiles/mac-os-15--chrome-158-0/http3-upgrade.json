@@ -2,7 +2,8 @@
   "userAgentId": "mac-os-15--chrome-158-0",
   "data": {
     "https": {
-      "attempted": false
+      "attempted": true,
+      "quicVersion": "00000001"
     }
   }
 }
